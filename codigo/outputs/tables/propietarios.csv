@@ -1,0 +1,29 @@
+anyo,grupo,medida,valor,desde,hasta,hogares
+2024,Alquiler,lambda,0.321925,0.222659,0.421684,2604
+2024,Alquiler,verdadera,0.706116,0.621967,0.797919,2604
+2024,Alquiler,de_zona,0.516151,0.434691,0.61143,2604
+2024,Alquiler,escala,0.889443,0.868492,0.909446,2604
+2024,Propiedad sin hipoteca,corregida_sin_escala,0.956327,0.83436,1.10375,10098
+2024,Propiedad sin hipoteca,ine,0.813019,0.742028,0.893205,10098
+2024,Propiedad sin hipoteca,de_zona,0.777063,0.704163,0.860034,10098
+2024,Propiedad sin hipoteca,corregida,1.020097,0.891164,1.171147,10098
+2024,Propiedad sin hipoteca,lambda_umbral,0.301238,0.196634,0.387987,10098
+2024,Propiedad con hipoteca,corregida_sin_escala,0.793258,0.654955,0.946535,5181
+2024,Propiedad con hipoteca,ine,0.702602,0.619651,0.799166,5181
+2024,Propiedad con hipoteca,de_zona,0.622143,0.536205,0.724319,5181
+2024,Propiedad con hipoteca,corregida,0.845443,0.699115,1.004757,5181
+2024,Propiedad con hipoteca,lambda_umbral,0.46055,0.348579,0.549603,5181
+2025,Alquiler,lambda,0.310779,0.180464,0.423876,2714
+2025,Alquiler,verdadera,0.692725,0.613834,0.787108,2714
+2025,Alquiler,de_zona,0.513406,0.437379,0.596875,2714
+2025,Alquiler,escala,0.934903,0.91248,0.958959,2714
+2025,Propiedad sin hipoteca,corregida_sin_escala,1.043081,0.905835,1.195501,10333
+2025,Propiedad sin hipoteca,ine,0.8375,0.77678,0.901508,10333
+2025,Propiedad sin hipoteca,de_zona,0.840986,0.781833,0.906605,10333
+2025,Propiedad sin hipoteca,corregida,1.079415,0.941621,1.234038,10333
+2025,Propiedad sin hipoteca,lambda_umbral,0.223725,0.135811,0.298377,10333
+2025,Propiedad con hipoteca,corregida_sin_escala,0.930021,0.779357,1.095815,5228
+2025,Propiedad con hipoteca,ine,0.757887,0.672569,0.843636,5228
+2025,Propiedad con hipoteca,de_zona,0.724861,0.638046,0.811781,5228
+2025,Propiedad con hipoteca,corregida,0.959899,0.806517,1.130361,5228
+2025,Propiedad con hipoteca,lambda_umbral,0.349213,0.245378,0.446476,5228

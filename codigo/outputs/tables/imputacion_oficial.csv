@@ -1,0 +1,259 @@
+anyo,grupo,medida,valor,desde,hasta
+2024,Propiedad sin hipoteca,ine_todos,0.811912,0.736901,0.895149
+2024,Propiedad sin hipoteca,estrato,0.730889,0.645199,0.81705
+2024,Propiedad sin hipoteca,estrato_sin_igualar,0.738909,0.653069,0.826141
+2024,Propiedad sin hipoteca,ine,0.776261,0.69474,0.858988
+2024,Propiedad sin hipoteca,ine_sin_igualar,0.776261,0.69474,0.858988
+2024,Propiedad sin hipoteca,opinion,0.858623,0.776243,0.953182
+2024,Propiedad sin hipoteca,opinion_sin_igualar,0.848145,0.767419,0.941646
+2024,Propiedad sin hipoteca,lambda_estrato,0.197783,0.134345,0.26898
+2024,Propiedad sin hipoteca,lambda_ine,0.130191,0.088697,0.176817
+2024,Propiedad sin hipoteca,diferencia,0.082361,0.053923,0.114664
+2024,Propiedad sin hipoteca,euros_opinion_1,-230.4834,-359.182617,-134.246394
+2024,Propiedad sin hipoteca,euros_opinion_2,-111.831489,-209.895294,38.41794
+2024,Propiedad sin hipoteca,euros_opinion_3,34.309501,-129.039989,155.101129
+2024,Propiedad sin hipoteca,euros_opinion_4,-15.89625,-141.340166,139.142939
+2024,Propiedad sin hipoteca,euros_opinion_5,324.089768,181.428944,473.474708
+2024,Propiedad con hipoteca,ine_todos,0.702861,0.619897,0.782225
+2024,Propiedad con hipoteca,estrato,0.650312,0.560594,0.746672
+2024,Propiedad con hipoteca,estrato_sin_igualar,0.653717,0.562844,0.751326
+2024,Propiedad con hipoteca,ine,0.691635,0.602758,0.779156
+2024,Propiedad con hipoteca,ine_sin_igualar,0.691635,0.602758,0.779156
+2024,Propiedad con hipoteca,opinion,0.764598,0.66106,0.855134
+2024,Propiedad con hipoteca,opinion_sin_igualar,0.763217,0.661063,0.852231
+2024,Propiedad con hipoteca,lambda_estrato,0.184986,0.106358,0.259151
+2024,Propiedad con hipoteca,lambda_ine,0.11991,0.068883,0.167977
+2024,Propiedad con hipoteca,diferencia,0.072963,0.040337,0.104015
+2024,Propiedad con hipoteca,euros_opinion_1,-187.618625,-323.491844,-58.201974
+2024,Propiedad con hipoteca,euros_opinion_2,-201.21002,-314.742661,-18.476716
+2024,Propiedad con hipoteca,euros_opinion_3,18.586849,-165.641833,239.4309
+2024,Propiedad con hipoteca,euros_opinion_4,119.733479,-91.392613,267.495124
+2024,Propiedad con hipoteca,euros_opinion_5,250.865767,65.604089,434.151539
+2024,Alquiler,escala_lugar,0.923908,0.906926,0.94585
+2024,Alquiler,lambda_lugar,0.332124,0.270695,0.382183
+2024,Alquiler,verdadera,0.706369,0.622553,0.802718
+2024,Alquiler,medida_lugar,0.509842,0.442703,0.590859
+2024,Alquiler,escala_hogar,0.939497,0.922119,0.961413
+2024,Alquiler,lambda_hogar,0.290196,0.222336,0.345608
+2024,Alquiler,medida_hogar,0.536384,0.46729,0.619313
+2024,Propiedad sin hipoteca,inquilinos_verdadera,0.837234,0.678363,0.994401
+2024,Propiedad sin hipoteca,inquilinos_medida,0.732067,0.590044,0.899496
+2024,Propiedad sin hipoteca,lambda,0.163681,0.039315,0.272833
+2024,Propiedad sin hipoteca,efectivos,345.119308,134.070504,238.79213
+2024,Propiedad sin hipoteca,corregida,0.920544,0.816145,1.034726
+2024,Propiedad sin hipoteca,corregida_todos,1.026723,0.922517,1.126543
+2024,Propiedad sin hipoteca,euros_1,-387.100073,-711.362611,-83.495189
+2024,Propiedad sin hipoteca,euros_2,-131.044089,-248.503415,-29.328549
+2024,Propiedad sin hipoteca,euros_3,12.113127,2.226726,25.568907
+2024,Propiedad sin hipoteca,euros_4,140.010916,30.665306,260.255498
+2024,Propiedad sin hipoteca,euros_5,366.323583,79.65657,670.990929
+2024,Propiedad sin hipoteca,imputado_1,7542.987976,7381.593718,7775.008257
+2024,Propiedad sin hipoteca,imputado_2,7594.869542,7409.731422,7811.224508
+2024,Propiedad sin hipoteca,imputado_3,7811.772476,7562.523485,8014.428824
+2024,Propiedad sin hipoteca,imputado_4,8092.044827,7849.925089,8367.648937
+2024,Propiedad sin hipoteca,imputado_5,9296.356356,9032.403106,9599.497438
+2024,Propiedad con hipoteca,inquilinos_verdadera,0.916722,0.765036,1.087214
+2024,Propiedad con hipoteca,inquilinos_medida,0.743949,0.582627,0.938948
+2024,Propiedad con hipoteca,lambda,0.241083,0.113184,0.33582
+2024,Propiedad con hipoteca,efectivos,710.46443,277.963463,421.806366
+2024,Propiedad con hipoteca,corregida,0.868338,0.722636,1.0116
+2024,Propiedad con hipoteca,corregida_todos,0.912083,0.794122,1.035741
+2024,Propiedad con hipoteca,euros_1,-627.219755,-1038.479258,-259.749913
+2024,Propiedad con hipoteca,euros_2,-203.289725,-330.239428,-83.137293
+2024,Propiedad con hipoteca,euros_3,12.926831,1.113299,22.806312
+2024,Propiedad con hipoteca,euros_4,205.649543,85.273927,346.19071
+2024,Propiedad con hipoteca,euros_5,612.653727,251.560529,1009.601897
+2024,Propiedad con hipoteca,imputado_1,8012.9025,7685.848587,8251.393885
+2024,Propiedad con hipoteca,imputado_2,7548.907163,7315.932681,7780.515933
+2024,Propiedad con hipoteca,imputado_3,8019.06936,7790.731018,8374.928942
+2024,Propiedad con hipoteca,imputado_4,8484.311274,8030.245612,8832.067744
+2024,Propiedad con hipoteca,imputado_5,10160.215972,9792.282087,10701.997813
+2024,Alquiler,euros_1,-541.035563,-674.493795,-384.277575
+2024,Alquiler,euros_reales_1,-507.155894,-680.881587,-284.167418
+2024,Alquiler,euros_2,-173.580485,-229.37042,-122.57875
+2024,Alquiler,euros_reales_2,-197.036281,-410.888222,-23.810063
+2024,Alquiler,euros_3,14.563539,-0.744448,27.791997
+2024,Alquiler,euros_reales_3,-50.233435,-197.860898,151.860973
+2024,Alquiler,euros_4,197.430357,137.88242,246.09071
+2024,Alquiler,euros_reales_4,192.384415,-33.718221,367.343433
+2024,Alquiler,euros_5,504.684771,359.484761,642.255614
+2024,Alquiler,euros_reales_5,564.039918,354.109634,771.992682
+2024,Menos de 40 años,verdadera,0.508326,0.379246,0.660204
+2024,Menos de 40 años,medida,0.348401,0.236298,0.462341
+2024,Menos de 40 años,corregida,0.458015,0.31184,0.627265
+2024,De 40 a 54 años,verdadera,0.772495,0.624742,0.966895
+2024,De 40 a 54 años,medida,0.581737,0.457069,0.742856
+2024,De 40 a 54 años,corregida,0.758174,0.610505,0.945598
+2024,55 años o más,verdadera,0.79912,0.661819,0.952675
+2024,55 años o más,medida,0.642678,0.530576,0.762945
+2024,55 años o más,corregida,0.857788,0.707916,1.012233
+2024,Una persona,verdadera,0.871897,0.709137,1.045592
+2024,Una persona,medida,0.607323,0.488636,0.75143
+2024,Una persona,corregida,0.72476,0.578873,0.888746
+2024,Dos personas,verdadera,0.636838,0.527787,0.775789
+2024,Dos personas,medida,0.552345,0.452458,0.676109
+2024,Dos personas,corregida,0.736702,0.591359,0.891872
+2024,Tres o más,verdadera,0.649045,0.533709,0.787778
+2024,Tres o más,medida,0.528204,0.419054,0.640762
+2024,Tres o más,corregida,0.706739,0.555508,0.869977
+2024,Casa,verdadera,0.935999,0.602925,1.310426
+2024,Casa,medida,0.868482,0.523479,1.274577
+2024,Casa,corregida,1.147089,0.70702,1.585436
+2024,Piso,verdadera,0.688212,0.604942,0.791437
+2024,Piso,medida,0.504232,0.437296,0.590298
+2024,Piso,corregida,0.529846,0.393917,0.709251
+2024,Municipio de 100 000 o más,verdadera,0.721205,0.616633,0.859585
+2024,Municipio de 100 000 o más,medida,0.566003,0.476106,0.68309
+2024,Municipio de 100 000 o más,corregida,0.781301,0.646352,0.964088
+2024,Municipio menor,verdadera,0.644834,0.490861,0.784845
+2024,Municipio menor,medida,0.449707,0.320852,0.559207
+2024,Municipio menor,corregida,0.589053,0.429128,0.734528
+2024,Ingresos bajos,verdadera,0.443683,0.014009,0.84005
+2024,Ingresos bajos,medida,0.404379,0.121636,0.732125
+2024,Ingresos bajos,corregida,0.555355,0.171516,0.972875
+2024,Ingresos medios,verdadera,0.389538,0.051736,0.83482
+2024,Ingresos medios,medida,0.302346,0.040959,0.657347
+2024,Ingresos medios,corregida,0.403645,0.054124,0.847222
+2024,Ingresos altos,verdadera,0.985006,0.741366,1.30996
+2024,Ingresos altos,medida,0.766082,0.546956,1.078196
+2024,Ingresos altos,corregida,0.943493,0.670185,1.353063
+2024,Hasta 69 m²,verdadera,0.647434,0.518053,0.785439
+2024,Hasta 69 m²,medida,0.500415,0.403026,0.627391
+2024,Hasta 69 m²,corregida,0.667114,0.534886,0.837895
+2024,De 70 a 89 m²,verdadera,0.648018,0.502637,0.875064
+2024,De 70 a 89 m²,medida,0.422333,0.301068,0.585232
+2024,De 70 a 89 m²,corregida,0.53319,0.381257,0.721441
+2024,90 m² o más,verdadera,0.754116,0.591193,0.912236
+2024,90 m² o más,medida,0.597468,0.466374,0.735044
+2024,90 m² o más,corregida,0.841683,0.66605,1.028263
+2024,Prueba,error_medida,0.153352,0.11818,0.203327
+2024,Prueba,error_corregida,0.081419,0.061815,0.127062
+2025,Propiedad sin hipoteca,ine_todos,0.836283,0.764597,0.911756
+2025,Propiedad sin hipoteca,estrato,0.771292,0.698448,0.855032
+2025,Propiedad sin hipoteca,estrato_sin_igualar,0.779263,0.705437,0.864436
+2025,Propiedad sin hipoteca,ine,0.799613,0.728864,0.885529
+2025,Propiedad sin hipoteca,ine_sin_igualar,0.799613,0.728864,0.885529
+2025,Propiedad sin hipoteca,opinion,0.851037,0.774438,0.940815
+2025,Propiedad sin hipoteca,opinion_sin_igualar,0.839225,0.765866,0.928207
+2025,Propiedad sin hipoteca,lambda_estrato,0.128477,0.063364,0.18986
+2025,Propiedad sin hipoteca,lambda_ine,0.083993,0.041529,0.123993
+2025,Propiedad sin hipoteca,diferencia,0.051423,0.02537,0.07775
+2025,Propiedad sin hipoteca,euros_opinion_1,-108.567455,-232.58358,7.668128
+2025,Propiedad sin hipoteca,euros_opinion_2,-123.946154,-237.179383,28.567813
+2025,Propiedad sin hipoteca,euros_opinion_3,-84.430341,-248.165203,33.218437
+2025,Propiedad sin hipoteca,euros_opinion_4,-0.644382,-134.75692,224.425583
+2025,Propiedad sin hipoteca,euros_opinion_5,317.692373,145.876054,449.65689
+2025,Propiedad con hipoteca,ine_todos,0.75685,0.678458,0.861054
+2025,Propiedad con hipoteca,estrato,0.707425,0.615088,0.80818
+2025,Propiedad con hipoteca,estrato_sin_igualar,0.711333,0.6166,0.81337
+2025,Propiedad con hipoteca,ine,0.741751,0.648847,0.842701
+2025,Propiedad con hipoteca,ine_sin_igualar,0.741751,0.648847,0.842701
+2025,Propiedad con hipoteca,opinion,0.801735,0.696952,0.9125
+2025,Propiedad con hipoteca,opinion_sin_igualar,0.798615,0.698046,0.906614
+2025,Propiedad con hipoteca,lambda_estrato,0.149238,0.067934,0.214172
+2025,Propiedad con hipoteca,lambda_ine,0.096174,0.04355,0.137754
+2025,Propiedad con hipoteca,diferencia,0.059984,0.025395,0.09124
+2025,Propiedad con hipoteca,euros_opinion_1,-135.545677,-271.109265,15.652055
+2025,Propiedad con hipoteca,euros_opinion_2,-204.981703,-397.577421,-27.376904
+2025,Propiedad con hipoteca,euros_opinion_3,-46.894991,-232.260963,125.696626
+2025,Propiedad con hipoteca,euros_opinion_4,135.510549,-47.332537,327.843663
+2025,Propiedad con hipoteca,euros_opinion_5,252.074931,33.120971,476.961322
+2025,Alquiler,escala_lugar,0.920925,0.899182,0.9439
+2025,Alquiler,lambda_lugar,0.331866,0.261015,0.387728
+2025,Alquiler,verdadera,0.691913,0.607282,0.790457
+2025,Alquiler,medida_lugar,0.499609,0.439202,0.570891
+2025,Alquiler,escala_hogar,0.933809,0.912614,0.95917
+2025,Alquiler,lambda_hogar,0.302558,0.220863,0.362601
+2025,Alquiler,medida_hogar,0.517833,0.452822,0.594612
+2025,Propiedad sin hipoteca,inquilinos_verdadera,0.779029,0.642433,0.940695
+2025,Propiedad sin hipoteca,inquilinos_medida,0.620729,0.519669,0.78138
+2025,Propiedad sin hipoteca,lambda,0.253467,0.139164,0.340518
+2025,Propiedad sin hipoteca,efectivos,347.906637,131.386587,238.37379
+2025,Propiedad sin hipoteca,corregida,1.018114,0.908926,1.1335
+2025,Propiedad sin hipoteca,corregida_todos,1.062873,0.967618,1.167593
+2025,Propiedad sin hipoteca,euros_1,-741.839445,-1150.840296,-332.058436
+2025,Propiedad sin hipoteca,euros_2,-231.722211,-356.082031,-104.419756
+2025,Propiedad sin hipoteca,euros_3,11.572496,3.830722,22.759287
+2025,Propiedad sin hipoteca,euros_4,265.701208,119.622213,410.261724
+2025,Propiedad sin hipoteca,euros_5,696.947002,311.138871,1087.058341
+2025,Propiedad sin hipoteca,imputado_1,7826.387732,7655.256891,8019.010027
+2025,Propiedad sin hipoteca,imputado_2,8201.849049,7960.432064,8516.094804
+2025,Propiedad sin hipoteca,imputado_3,8265.65589,8039.562126,8500.673299
+2025,Propiedad sin hipoteca,imputado_4,8760.404774,8466.296023,9032.542653
+2025,Propiedad sin hipoteca,imputado_5,9864.667877,9614.184735,10136.917307
+2025,Propiedad con hipoteca,inquilinos_verdadera,0.839979,0.703918,0.978793
+2025,Propiedad con hipoteca,inquilinos_medida,0.681357,0.569133,0.808341
+2025,Propiedad con hipoteca,lambda,0.236737,0.141729,0.316768
+2025,Propiedad con hipoteca,efectivos,634.874248,238.21953,417.146026
+2025,Propiedad con hipoteca,corregida,0.92587,0.802583,1.053697
+2025,Propiedad con hipoteca,corregida_todos,0.987164,0.864919,1.105626
+2025,Propiedad con hipoteca,euros_1,-757.895705,-1162.93253,-389.812163
+2025,Propiedad con hipoteca,euros_2,-254.68118,-389.211475,-133.933442
+2025,Propiedad con hipoteca,euros_3,3.003061,-8.470416,17.613889
+2025,Propiedad con hipoteca,euros_4,275.732697,144.329164,423.001808
+2025,Propiedad con hipoteca,euros_5,735.261322,378.962074,1123.099046
+2025,Propiedad con hipoteca,imputado_1,7966.521654,7693.132647,8205.058621
+2025,Propiedad con hipoteca,imputado_2,8243.656155,7965.715576,8515.400705
+2025,Propiedad con hipoteca,imputado_3,8741.346794,8382.311236,9065.960998
+2025,Propiedad con hipoteca,imputado_4,9132.388683,8846.046477,9509.411293
+2025,Propiedad con hipoteca,imputado_5,11119.5537,10631.185365,11681.371561
+2025,Alquiler,euros_1,-536.672167,-706.495361,-348.006251
+2025,Alquiler,euros_reales_1,-433.291368,-647.999547,-193.032309
+2025,Alquiler,euros_2,-160.909839,-215.417887,-99.572032
+2025,Alquiler,euros_reales_2,-307.903648,-516.684928,-68.256641
+2025,Alquiler,euros_3,8.972608,-1.289907,24.386687
+2025,Alquiler,euros_reales_3,-71.97572,-328.665022,144.409924
+2025,Alquiler,euros_4,191.80885,122.642859,253.59473
+2025,Alquiler,euros_reales_4,243.513288,-4.04856,429.031285
+2025,Alquiler,euros_5,499.06629,315.792773,659.45053
+2025,Alquiler,euros_reales_5,571.889899,330.956333,842.876913
+2025,Menos de 40 años,verdadera,0.53379,0.334897,0.751291
+2025,Menos de 40 años,medida,0.385698,0.264527,0.538987
+2025,Menos de 40 años,corregida,0.518118,0.362612,0.737426
+2025,De 40 a 54 años,verdadera,0.767633,0.615562,0.921949
+2025,De 40 a 54 años,medida,0.569557,0.445906,0.69392
+2025,De 40 a 54 años,corregida,0.741693,0.57898,0.896735
+2025,55 años o más,verdadera,0.757604,0.607715,0.919271
+2025,55 años o más,medida,0.591798,0.473381,0.741379
+2025,55 años o más,corregida,0.794331,0.633887,0.982364
+2025,Una persona,verdadera,0.771636,0.60681,0.935793
+2025,Una persona,medida,0.49839,0.362627,0.642694
+2025,Una persona,corregida,0.616028,0.461852,0.794152
+2025,Dos personas,verdadera,0.725456,0.570499,0.929623
+2025,Dos personas,medida,0.534979,0.400554,0.701646
+2025,Dos personas,corregida,0.704993,0.530709,0.912297
+2025,Tres o más,verdadera,0.634917,0.509196,0.760776
+2025,Tres o más,medida,0.533308,0.436464,0.652919
+2025,Tres o más,corregida,0.784867,0.639336,0.9683
+2025,Casa,verdadera,0.670682,0.468826,0.889388
+2025,Casa,medida,0.4429,0.26396,0.632413
+2025,Casa,corregida,0.60734,0.370248,0.846768
+2025,Piso,verdadera,0.698482,0.598083,0.8042
+2025,Piso,medida,0.518848,0.451869,0.602555
+2025,Piso,corregida,0.753184,0.568633,1.028252
+2025,Municipio de 100 000 o más,verdadera,0.715177,0.60062,0.833425
+2025,Municipio de 100 000 o más,medida,0.529773,0.439349,0.625502
+2025,Municipio de 100 000 o más,corregida,0.690998,0.562422,0.835706
+2025,Municipio menor,verdadera,0.667039,0.535628,0.803351
+2025,Municipio menor,medida,0.497218,0.390628,0.623867
+2025,Municipio menor,corregida,0.688525,0.540801,0.863368
+2025,Ingresos bajos,verdadera,0.194876,-0.559216,0.627432
+2025,Ingresos bajos,medida,0.259467,-0.148845,0.609589
+2025,Ingresos bajos,corregida,0.36693,-0.230683,0.794243
+2025,Ingresos medios,verdadera,0.688921,0.318033,1.381607
+2025,Ingresos medios,medida,0.460777,0.172666,1.068542
+2025,Ingresos medios,corregida,0.619287,0.240157,1.341164
+2025,Ingresos altos,verdadera,0.921024,0.673469,1.242051
+2025,Ingresos altos,medida,0.678413,0.44784,1.017848
+2025,Ingresos altos,corregida,0.86064,0.565351,1.29669
+2025,Hasta 69 m²,verdadera,0.568716,0.421559,0.742078
+2025,Hasta 69 m²,medida,0.338291,0.209674,0.490012
+2025,Hasta 69 m²,corregida,0.454816,0.289467,0.672619
+2025,De 70 a 89 m²,verdadera,0.694962,0.512144,0.868747
+2025,De 70 a 89 m²,medida,0.489351,0.360453,0.616997
+2025,De 70 a 89 m²,corregida,0.64399,0.483928,0.822461
+2025,90 m² o más,verdadera,0.798433,0.638997,1.012128
+2025,90 m² o más,medida,0.611353,0.481467,0.762793
+2025,90 m² o más,corregida,0.893469,0.6874,1.118923
+2025,Prueba,error_medida,0.187401,0.143669,0.240241
+2025,Prueba,error_corregida,0.070628,0.059433,0.146474

@@ -1,0 +1,57 @@
+variante,hogares,medida,bien,valor,error,desde,hasta
+Principal,47895,Inquilinos,energia,-0.808932,0.497264,-1.863085,0.24522
+Principal,47895,Inquilinos,alimentos,0.29018,0.302086,-0.350214,0.930574
+Principal,47895,Inquilinos,transporte,-0.388713,0.299597,-1.023831,0.246405
+Principal,47895,Inquilinos,resto,0.072557,0.142222,-0.228941,0.374055
+Principal,342736,Propietarios,energia,-0.129369,0.257203,-0.674616,0.415877
+Principal,342736,Propietarios,alimentos,-0.004122,0.270019,-0.576537,0.568292
+Principal,342736,Propietarios,transporte,-0.074455,0.256574,-0.618366,0.469457
+Principal,342736,Propietarios,resto,0.0321,0.093604,-0.166331,0.230532
+Tendencia común,47895,Inquilinos,energia,0.218168,0.313078,-0.445529,0.881865
+Tendencia común,47895,Inquilinos,alimentos,-0.0197,0.199671,-0.442984,0.403583
+Tendencia común,47895,Inquilinos,transporte,-0.567683,0.218435,-1.030745,-0.104622
+Tendencia común,47895,Inquilinos,resto,0.120545,0.081822,-0.05291,0.294
+Tendencia común,342736,Propietarios,energia,0.56836,0.149708,0.250994,0.885726
+Tendencia común,342736,Propietarios,alimentos,0.066605,0.141615,-0.233605,0.366815
+Tendencia común,342736,Propietarios,transporte,-0.78682,0.247939,-1.312426,-0.261213
+Tendencia común,342736,Propietarios,resto,0.075452,0.047576,-0.025404,0.176308
+Tendencias propias,47895,Inquilinos,energia,-0.525751,0.418645,-1.413238,0.361736
+Tendencias propias,47895,Inquilinos,alimentos,0.535683,0.557291,-0.645721,1.717087
+Tendencias propias,47895,Inquilinos,transporte,-0.762672,1.308594,-3.536768,2.011424
+Tendencias propias,47895,Inquilinos,resto,0.027351,0.530123,-1.09646,1.151162
+Tendencias propias,342736,Propietarios,energia,-0.586789,0.398078,-1.430677,0.2571
+Tendencias propias,342736,Propietarios,alimentos,0.106261,0.193667,-0.304294,0.516815
+Tendencias propias,342736,Propietarios,transporte,0.394062,0.562315,-0.797992,1.586116
+Tendencias propias,342736,Propietarios,resto,-0.059813,0.098308,-0.268217,0.14859
+Gasto instrumentado,47851,Inquilinos,energia,-0.704759,0.52004,-1.807195,0.397677
+Gasto instrumentado,47851,Inquilinos,alimentos,0.227532,0.314878,-0.439979,0.895044
+Gasto instrumentado,47851,Inquilinos,transporte,-0.496575,0.291379,-1.114271,0.121121
+Gasto instrumentado,47851,Inquilinos,resto,0.112445,0.149851,-0.205225,0.430115
+Gasto instrumentado,342655,Propietarios,energia,-0.115456,0.253797,-0.653483,0.42257
+Gasto instrumentado,342655,Propietarios,alimentos,-0.014604,0.267293,-0.581241,0.552033
+Gasto instrumentado,342655,Propietarios,transporte,-0.098149,0.267153,-0.664487,0.46819
+Gasto instrumentado,342655,Propietarios,resto,0.039773,0.092189,-0.155659,0.235205
+Sin 2020 ni 2021,43528,Inquilinos,energia,-0.575327,0.462125,-1.554988,0.404335
+Sin 2020 ni 2021,43528,Inquilinos,alimentos,0.109324,0.343461,-0.618781,0.837429
+Sin 2020 ni 2021,43528,Inquilinos,transporte,-0.227867,0.289241,-0.841031,0.385297
+Sin 2020 ni 2021,43528,Inquilinos,resto,0.079914,0.17941,-0.300419,0.460247
+Sin 2020 ni 2021,311359,Propietarios,energia,-0.004331,0.264491,-0.565026,0.556364
+Sin 2020 ni 2021,311359,Propietarios,alimentos,-0.071059,0.276199,-0.656574,0.514456
+Sin 2020 ni 2021,311359,Propietarios,transporte,-0.04095,0.258122,-0.588143,0.506243
+Sin 2020 ni 2021,311359,Propietarios,resto,0.037372,0.099708,-0.173999,0.248743
+De 2016 a 2025,25938,Inquilinos,energia,-0.328772,1.916011,-4.390535,3.73299
+De 2016 a 2025,25938,Inquilinos,alimentos,1.579774,0.775034,-0.063224,3.222772
+De 2016 a 2025,25938,Inquilinos,transporte,-4.073577,1.614147,-7.495416,-0.651738
+De 2016 a 2025,25938,Inquilinos,resto,0.333363,0.413013,-0.542186,1.208912
+De 2016 a 2025,163636,Propietarios,energia,-0.640564,0.948622,-2.651552,1.370424
+De 2016 a 2025,163636,Propietarios,alimentos,0.362192,0.506769,-0.71211,1.436494
+De 2016 a 2025,163636,Propietarios,transporte,-0.264483,0.844928,-2.05565,1.526685
+De 2016 a 2025,163636,Propietarios,resto,-0.018117,0.234893,-0.516068,0.479834
+Índice fiscal (IPVA),31038,Inquilinos,energia,-0.024904,0.774445,-1.685923,1.636115
+Índice fiscal (IPVA),31038,Inquilinos,alimentos,0.311857,0.300993,-0.33371,0.957424
+Índice fiscal (IPVA),31038,Inquilinos,transporte,-1.533096,0.71738,-3.071724,0.005532
+Índice fiscal (IPVA),31038,Inquilinos,resto,0.247906,0.255677,-0.300466,0.796278
+Índice fiscal (IPVA),203646,Propietarios,energia,-0.21213,0.339341,-0.939944,0.515684
+Índice fiscal (IPVA),203646,Propietarios,alimentos,0.362313,0.287106,-0.253468,0.978094
+Índice fiscal (IPVA),203646,Propietarios,transporte,-0.85488,0.311039,-1.521992,-0.187767
+Índice fiscal (IPVA),203646,Propietarios,resto,0.058781,0.085153,-0.123854,0.241416

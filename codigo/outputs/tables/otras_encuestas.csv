@@ -1,0 +1,308 @@
+periodo,grupo,medida,valor,desde,hasta
+2007,Alquiler,verdadera,0.738405,0.585647,0.930181
+2007,Alquiler,ine,0.577415,0.446256,0.732413
+2007,Alquiler,diferencia,0.16099,0.085041,0.235297
+2007,Propiedad sin hipoteca,ine,0.768417,0.692334,0.836202
+2007,Propiedad sin hipoteca,solo_media,0.741737,0.667844,0.811416
+2007,Propiedad sin hipoteca,ine_responde,0.762299,0.687401,0.833473
+2007,Propiedad sin hipoteca,opinion,0.815943,0.733426,0.89682
+2007,Propiedad sin hipoteca,diferencia,0.053644,0.028371,0.080741
+2007,Propiedad con hipoteca,ine,0.706954,0.623233,0.771684
+2007,Propiedad con hipoteca,solo_media,0.672992,0.587583,0.743904
+2007,Propiedad con hipoteca,ine_responde,0.70741,0.622551,0.785019
+2007,Propiedad con hipoteca,opinion,0.774761,0.691707,0.859753
+2007,Propiedad con hipoteca,diferencia,0.067351,0.031851,0.095586
+2007,Método,peso,0.3,,
+2007,Método,redondas,0.697966,,
+2007,Método,reconstruido,0.869572,,
+2007,Método,solo_media,0.363502,,
+2008,Alquiler,verdadera,0.888329,0.739325,1.055673
+2008,Alquiler,ine,0.635823,0.524613,0.765195
+2008,Alquiler,diferencia,0.252507,0.178484,0.324585
+2008,Propiedad sin hipoteca,ine,0.768573,0.695354,0.846434
+2008,Propiedad sin hipoteca,solo_media,0.750404,0.678799,0.822833
+2008,Propiedad sin hipoteca,ine_responde,0.742578,0.659582,0.824346
+2008,Propiedad sin hipoteca,opinion,0.786384,0.696458,0.873749
+2008,Propiedad sin hipoteca,diferencia,0.043806,0.020078,0.070987
+2008,Propiedad con hipoteca,ine,0.695831,0.626873,0.767628
+2008,Propiedad con hipoteca,solo_media,0.677987,0.604279,0.750788
+2008,Propiedad con hipoteca,ine_responde,0.68514,0.609621,0.758198
+2008,Propiedad con hipoteca,opinion,0.717242,0.640778,0.797661
+2008,Propiedad con hipoteca,diferencia,0.032102,0.003165,0.062349
+2008,Método,peso,0.3,,
+2008,Método,redondas,0.715111,,
+2008,Método,reconstruido,0.873023,,
+2008,Método,solo_media,0.363548,,
+2009,Alquiler,verdadera,0.788929,0.661708,0.904429
+2009,Alquiler,ine,0.579528,0.482871,0.674977
+2009,Alquiler,diferencia,0.209401,0.135058,0.280292
+2009,Propiedad sin hipoteca,ine,0.825762,0.729827,0.926661
+2009,Propiedad sin hipoteca,solo_media,0.798735,0.705471,0.899895
+2009,Propiedad sin hipoteca,ine_responde,0.848223,0.74158,0.969265
+2009,Propiedad sin hipoteca,opinion,0.90152,0.79248,1.020097
+2009,Propiedad sin hipoteca,diferencia,0.053297,0.033428,0.075264
+2009,Propiedad con hipoteca,ine,0.748477,0.68419,0.821485
+2009,Propiedad con hipoteca,solo_media,0.74161,0.670902,0.808937
+2009,Propiedad con hipoteca,ine_responde,0.737307,0.665551,0.814517
+2009,Propiedad con hipoteca,opinion,0.761129,0.687179,0.843927
+2009,Propiedad con hipoteca,diferencia,0.023822,-0.001957,0.050739
+2009,Método,peso,0.3,,
+2009,Método,redondas,0.679021,,
+2009,Método,reconstruido,0.823815,,
+2009,Método,solo_media,0.372251,,
+2010,Alquiler,verdadera,0.756666,0.623979,0.914608
+2010,Alquiler,ine,0.587451,0.477959,0.724023
+2010,Alquiler,diferencia,0.169215,0.100733,0.227783
+2010,Propiedad sin hipoteca,ine,0.77979,0.698715,0.861497
+2010,Propiedad sin hipoteca,solo_media,0.743526,0.663762,0.823915
+2010,Propiedad sin hipoteca,ine_responde,0.780972,0.695792,0.87352
+2010,Propiedad sin hipoteca,opinion,0.848336,0.760492,0.946968
+2010,Propiedad sin hipoteca,diferencia,0.067364,0.047966,0.088431
+2010,Propiedad con hipoteca,ine,0.719962,0.652761,0.791219
+2010,Propiedad con hipoteca,solo_media,0.702504,0.630692,0.775018
+2010,Propiedad con hipoteca,ine_responde,0.725411,0.650103,0.809655
+2010,Propiedad con hipoteca,opinion,0.759679,0.676823,0.847713
+2010,Propiedad con hipoteca,diferencia,0.034268,0.011617,0.062585
+2010,Método,peso,0.3,,
+2010,Método,redondas,0.684888,,
+2010,Método,reconstruido,0.83227,,
+2010,Método,solo_media,0.384679,,
+2011,Alquiler,verdadera,0.786421,0.691119,0.892127
+2011,Alquiler,ine,0.582117,0.499744,0.673946
+2011,Alquiler,diferencia,0.204304,0.145494,0.265799
+2011,Propiedad sin hipoteca,ine,0.677223,0.603785,0.743343
+2011,Propiedad sin hipoteca,solo_media,0.659476,0.584283,0.728226
+2011,Propiedad sin hipoteca,ine_responde,0.681676,0.605171,0.750028
+2011,Propiedad sin hipoteca,opinion,0.720106,0.646591,0.79526
+2011,Propiedad sin hipoteca,diferencia,0.03843,0.015903,0.064492
+2011,Propiedad con hipoteca,ine,0.681422,0.615908,0.752501
+2011,Propiedad con hipoteca,solo_media,0.663178,0.592739,0.734915
+2011,Propiedad con hipoteca,ine_responde,0.658582,0.59334,0.728437
+2011,Propiedad con hipoteca,opinion,0.698025,0.628492,0.779564
+2011,Propiedad con hipoteca,diferencia,0.039443,0.008355,0.070587
+2011,Método,peso,0.3,,
+2011,Método,redondas,0.681653,,
+2011,Método,reconstruido,0.851514,,
+2011,Método,solo_media,0.362173,,
+2012,Alquiler,verdadera,0.719165,0.617861,0.827799
+2012,Alquiler,ine,0.53748,0.465614,0.622149
+2012,Alquiler,diferencia,0.181685,0.122179,0.233684
+2012,Propiedad sin hipoteca,ine,0.752217,0.684053,0.818947
+2012,Propiedad sin hipoteca,solo_media,0.741612,0.671272,0.807719
+2012,Propiedad sin hipoteca,ine_responde,0.766382,0.687096,0.838092
+2012,Propiedad sin hipoteca,opinion,0.791538,0.709726,0.875907
+2012,Propiedad sin hipoteca,diferencia,0.025156,0.002467,0.050237
+2012,Propiedad con hipoteca,ine,0.647617,0.576915,0.722158
+2012,Propiedad con hipoteca,solo_media,0.627639,0.558549,0.701338
+2012,Propiedad con hipoteca,ine_responde,0.638906,0.564616,0.712471
+2012,Propiedad con hipoteca,opinion,0.67757,0.60392,0.762987
+2012,Propiedad con hipoteca,diferencia,0.038665,0.010756,0.067719
+2012,Método,peso,0.3,,
+2012,Método,redondas,0.646704,,
+2012,Método,reconstruido,0.824114,,
+2012,Método,solo_media,0.379036,,
+2013,Alquiler,verdadera,0.719259,0.636008,0.81655
+2013,Alquiler,ine,0.535829,0.468029,0.621423
+2013,Alquiler,diferencia,0.183429,0.13366,0.230011
+2013,Propiedad sin hipoteca,ine,0.752055,0.694695,0.812275
+2013,Propiedad sin hipoteca,solo_media,0.735389,0.679417,0.800603
+2013,Propiedad sin hipoteca,ine_responde,0.790031,0.723938,0.860036
+2013,Propiedad sin hipoteca,opinion,0.829391,0.759327,0.89852
+2013,Propiedad sin hipoteca,diferencia,0.039361,0.015818,0.059434
+2013,Propiedad con hipoteca,ine,0.670736,0.608166,0.739464
+2013,Propiedad con hipoteca,solo_media,0.642772,0.576282,0.713482
+2013,Propiedad con hipoteca,ine_responde,0.6943,0.624478,0.767061
+2013,Propiedad con hipoteca,opinion,0.760489,0.691019,0.837735
+2013,Propiedad con hipoteca,diferencia,0.066188,0.041682,0.096212
+2013,Método,peso,0.3,,
+2013,Método,redondas,0.647056,,
+2013,Método,reconstruido,0.820356,,
+2013,Método,solo_media,0.389098,,
+2014,Alquiler,verdadera,0.722845,0.642181,0.823749
+2014,Alquiler,ine,0.547352,0.475665,0.64136
+2014,Alquiler,diferencia,0.175493,0.128674,0.212887
+2014,Propiedad sin hipoteca,ine,0.709285,0.65662,0.767012
+2014,Propiedad sin hipoteca,solo_media,0.693361,0.64046,0.753444
+2014,Propiedad sin hipoteca,ine_responde,0.716379,0.6536,0.781156
+2014,Propiedad sin hipoteca,opinion,0.750515,0.681539,0.818732
+2014,Propiedad sin hipoteca,diferencia,0.034137,0.013745,0.05324
+2014,Propiedad con hipoteca,ine,0.650819,0.585832,0.711001
+2014,Propiedad con hipoteca,solo_media,0.631061,0.563051,0.694591
+2014,Propiedad con hipoteca,ine_responde,0.647476,0.578954,0.72113
+2014,Propiedad con hipoteca,opinion,0.699016,0.632862,0.767422
+2014,Propiedad con hipoteca,diferencia,0.051539,0.024444,0.073779
+2014,Método,peso,0.3,,
+2014,Método,redondas,0.638436,,
+2014,Método,reconstruido,0.799606,,
+2014,Método,solo_media,0.380529,,
+2015,Alquiler,verdadera,0.760909,0.659692,0.879542
+2015,Alquiler,ine,0.533851,0.44688,0.631196
+2015,Alquiler,diferencia,0.227057,0.173468,0.272786
+2015,Propiedad sin hipoteca,ine,0.73825,0.670658,0.802256
+2015,Propiedad sin hipoteca,solo_media,0.707347,0.641457,0.77079
+2015,Propiedad sin hipoteca,ine_responde,0.738279,0.667078,0.812078
+2015,Propiedad sin hipoteca,opinion,0.809501,0.741581,0.890906
+2015,Propiedad sin hipoteca,diferencia,0.071222,0.049837,0.093959
+2015,Propiedad con hipoteca,ine,0.655605,0.587691,0.732888
+2015,Propiedad con hipoteca,solo_media,0.623562,0.554066,0.697382
+2015,Propiedad con hipoteca,ine_responde,0.642964,0.566623,0.724581
+2015,Propiedad con hipoteca,opinion,0.711499,0.625671,0.792606
+2015,Propiedad con hipoteca,diferencia,0.068535,0.041806,0.097245
+2015,Método,peso,0.3,,
+2015,Método,redondas,0.631888,,
+2015,Método,reconstruido,0.796515,,
+2015,Método,solo_media,0.368902,,
+2016,Alquiler,verdadera,0.724667,0.646776,0.822094
+2016,Alquiler,ine,0.514419,0.449192,0.59296
+2016,Alquiler,diferencia,0.210248,0.152437,0.263168
+2016,Propiedad sin hipoteca,ine,0.71708,0.653986,0.779247
+2016,Propiedad sin hipoteca,solo_media,0.716529,0.654357,0.778872
+2016,Propiedad con hipoteca,ine,0.586633,0.516175,0.660046
+2016,Propiedad con hipoteca,solo_media,0.587195,0.516357,0.660754
+2016,Método,peso,0.36,,
+2016,Método,redondas,0.004596,,
+2016,Método,reconstruido,0.82212,,
+2016,Método,solo_media,0.944269,,
+2017,Alquiler,verdadera,0.810946,0.713939,0.915606
+2017,Alquiler,ine,0.606161,0.525954,0.709229
+2017,Alquiler,diferencia,0.204785,0.132993,0.256781
+2017,Propiedad sin hipoteca,ine,0.687398,0.630589,0.756891
+2017,Propiedad sin hipoteca,solo_media,0.688875,0.63123,0.756804
+2017,Propiedad con hipoteca,ine,0.664704,0.603537,0.731366
+2017,Propiedad con hipoteca,solo_media,0.663646,0.602149,0.730473
+2017,Método,peso,0.5,,
+2017,Método,redondas,0.011659,,
+2017,Método,reconstruido,0.837585,,
+2017,Método,solo_media,0.955789,,
+2018,Alquiler,verdadera,0.807173,0.703502,0.915344
+2018,Alquiler,ine,0.547397,0.457844,0.660221
+2018,Alquiler,diferencia,0.259776,0.198463,0.322436
+2018,Propiedad sin hipoteca,ine,0.763828,0.705605,0.82771
+2018,Propiedad sin hipoteca,solo_media,0.763224,0.705712,0.827449
+2018,Propiedad con hipoteca,ine,0.643086,0.57933,0.717304
+2018,Propiedad con hipoteca,solo_media,0.643447,0.579405,0.717622
+2018,Método,peso,0.38,,
+2018,Método,redondas,0.008059,,
+2018,Método,reconstruido,0.843861,,
+2018,Método,solo_media,0.957573,,
+2019,Alquiler,verdadera,0.774497,0.679734,0.880616
+2019,Alquiler,ine,0.517447,0.428381,0.609086
+2019,Alquiler,diferencia,0.25705,0.193686,0.328889
+2019,Propiedad sin hipoteca,ine,0.765377,0.7019,0.824109
+2019,Propiedad sin hipoteca,solo_media,0.764759,0.700558,0.823129
+2019,Propiedad con hipoteca,ine,0.681721,0.611281,0.754099
+2019,Propiedad con hipoteca,solo_media,0.680633,0.610694,0.753562
+2019,Método,peso,0.08,,
+2019,Método,redondas,0.003121,,
+2019,Método,reconstruido,0.84501,,
+2019,Método,solo_media,0.960656,,
+2020,Alquiler,verdadera,0.719536,0.644617,0.813281
+2020,Alquiler,ine,0.52973,0.458061,0.613374
+2020,Alquiler,diferencia,0.189806,0.120787,0.255623
+2020,Propiedad sin hipoteca,ine,0.739541,0.665437,0.815984
+2020,Propiedad sin hipoteca,solo_media,0.73961,0.664867,0.815604
+2020,Propiedad con hipoteca,ine,0.681981,0.608009,0.764035
+2020,Propiedad con hipoteca,solo_media,0.681944,0.606749,0.764372
+2020,Método,peso,0.9,,
+2020,Método,redondas,0.017699,,
+2020,Método,reconstruido,0.840708,,
+2020,Método,solo_media,0.952889,,
+2021,Alquiler,verdadera,0.54934,0.233107,0.869528
+2021,Alquiler,ine,0.29965,-0.007187,0.590066
+2021,Alquiler,diferencia,0.249689,0.144678,0.388072
+2021,Propiedad sin hipoteca,ine,0.78822,0.719554,0.860997
+2021,Propiedad sin hipoteca,solo_media,0.784793,0.717466,0.857641
+2021,Propiedad con hipoteca,ine,0.70576,0.630775,0.792317
+2021,Propiedad con hipoteca,solo_media,0.704472,0.629002,0.791182
+2021,Método,peso,0.08,,
+2021,Método,redondas,0.00508,,
+2021,Método,reconstruido,0.839689,,
+2021,Método,solo_media,0.940904,,
+2022,Alquiler,verdadera,0.708509,0.618306,0.81209
+2022,Alquiler,ine,0.50032,0.416741,0.600041
+2022,Alquiler,diferencia,0.208189,0.128785,0.281696
+2022,Propiedad sin hipoteca,ine,0.751669,0.683859,0.819707
+2022,Propiedad sin hipoteca,solo_media,0.752412,0.685006,0.819776
+2022,Propiedad con hipoteca,ine,0.604724,0.545972,0.678939
+2022,Propiedad con hipoteca,solo_media,0.600329,0.541104,0.672391
+2022,Método,peso,0.09,,
+2022,Método,redondas,0.009592,,
+2022,Método,reconstruido,0.834225,,
+2022,Método,solo_media,0.921171,,
+2023,Alquiler,verdadera,0.688586,0.603363,0.793558
+2023,Alquiler,ine,0.440597,0.354517,0.535664
+2023,Alquiler,diferencia,0.247989,0.17419,0.328714
+2023,Propiedad sin hipoteca,ine,0.716821,0.650014,0.786565
+2023,Propiedad sin hipoteca,solo_media,0.715861,0.649125,0.785161
+2023,Propiedad con hipoteca,ine,0.676063,0.59423,0.769586
+2023,Propiedad con hipoteca,solo_media,0.676222,0.594846,0.769778
+2023,Método,peso,0.62,,
+2023,Método,redondas,0.006451,,
+2023,Método,reconstruido,0.863789,,
+2023,Método,solo_media,0.966878,,
+2024,Alquiler,verdadera,0.706369,0.622553,0.802718
+2024,Alquiler,ine,0.536384,0.46729,0.619313
+2024,Alquiler,diferencia,0.169984,0.123087,0.215441
+2024,Propiedad sin hipoteca,ine,0.779878,0.711449,0.855556
+2024,Propiedad sin hipoteca,solo_media,0.743996,0.676761,0.821372
+2024,Propiedad sin hipoteca,ine_responde,0.776261,0.69474,0.858988
+2024,Propiedad sin hipoteca,opinion,0.858623,0.776243,0.953182
+2024,Propiedad sin hipoteca,diferencia,0.082361,0.053923,0.114664
+2024,Propiedad con hipoteca,ine,0.679153,0.59687,0.759557
+2024,Propiedad con hipoteca,solo_media,0.642091,0.560613,0.723501
+2024,Propiedad con hipoteca,ine_responde,0.691635,0.602758,0.779156
+2024,Propiedad con hipoteca,opinion,0.764598,0.66106,0.855134
+2024,Propiedad con hipoteca,diferencia,0.072963,0.040337,0.104015
+2024,Método,peso,0.3,,
+2024,Método,redondas,0.709863,,
+2024,Método,reconstruido,0.854157,,
+2024,Método,solo_media,0.35036,,
+2025,Alquiler,verdadera,0.691913,0.607282,0.790457
+2025,Alquiler,ine,0.517833,0.452822,0.594612
+2025,Alquiler,diferencia,0.17408,0.118132,0.222071
+2025,Propiedad sin hipoteca,ine,0.826625,0.763732,0.899634
+2025,Propiedad sin hipoteca,solo_media,0.801913,0.739148,0.877866
+2025,Propiedad sin hipoteca,ine_responde,0.799613,0.728864,0.885529
+2025,Propiedad sin hipoteca,opinion,0.851037,0.774438,0.940815
+2025,Propiedad sin hipoteca,diferencia,0.051423,0.02537,0.07775
+2025,Propiedad con hipoteca,ine,0.718546,0.633942,0.823277
+2025,Propiedad con hipoteca,solo_media,0.690979,0.608739,0.787073
+2025,Propiedad con hipoteca,ine_responde,0.741751,0.648847,0.842701
+2025,Propiedad con hipoteca,opinion,0.801735,0.696952,0.9125
+2025,Propiedad con hipoteca,diferencia,0.059984,0.025395,0.09124
+2025,Método,peso,0.3,,
+2025,Método,redondas,0.704139,,
+2025,Método,reconstruido,0.863639,,
+2025,Método,solo_media,0.3726,,
+2007-2015,Alquiler,verdadera,0.764548,0.70516,0.823935
+2016-2023,Alquiler,verdadera,0.722907,0.650668,0.795145
+2007-2023,Alquiler,verdadera,0.744952,0.698108,0.791796
+2007-2015,Alquiler,ine,0.568539,0.519272,0.617805
+2016-2023,Alquiler,ine,0.494465,0.428739,0.560191
+2007-2023,Alquiler,ine,0.53368,0.49277,0.57459
+escalon,Alquiler,ine,-0.066541,-0.145621,0.012539
+2007-2015,Alquiler,diferencia,0.196009,0.166684,0.225334
+2016-2023,Alquiler,diferencia,0.228442,0.190803,0.266081
+2007-2023,Alquiler,diferencia,0.211272,0.187703,0.23484
+2007-2015,Propiedad sin hipoteca,ine,0.752397,0.718,0.786794
+2016-2023,Propiedad sin hipoteca,ine,0.741242,0.707277,0.775207
+2007-2023,Propiedad sin hipoteca,ine,0.747148,0.722897,0.771398
+escalon,Propiedad sin hipoteca,ine,-0.020401,-0.066581,0.025779
+2007-2015,Propiedad sin hipoteca,solo_media,0.730176,0.695598,0.764755
+2016-2023,Propiedad sin hipoteca,solo_media,0.740758,0.706804,0.774712
+2007-2023,Propiedad sin hipoteca,solo_media,0.735156,0.710837,0.759475
+escalon,Propiedad sin hipoteca,solo_media,0.002804,-0.043532,0.049139
+2007-2015,Propiedad sin hipoteca,ine_responde,0.758535,0.71983,0.797241
+2007-2015,Propiedad sin hipoteca,opinion,0.805915,0.765661,0.846169
+2007-2015,Propiedad sin hipoteca,diferencia,0.04738,0.03663,0.058129
+2007-2015,Propiedad con hipoteca,ine,0.68638,0.653885,0.718876
+2016-2023,Propiedad con hipoteca,ine,0.655584,0.617571,0.693598
+2007-2023,Propiedad con hipoteca,ine,0.671888,0.647068,0.696708
+escalon,Propiedad con hipoteca,ine,-0.033063,-0.082213,0.016087
+2007-2015,Propiedad con hipoteca,solo_media,0.664812,0.631469,0.698154
+2016-2023,Propiedad con hipoteca,solo_media,0.654736,0.616731,0.692741
+2007-2023,Propiedad con hipoteca,solo_media,0.66007,0.63494,0.6852
+escalon,Propiedad con hipoteca,solo_media,-0.010389,-0.05988,0.039102
+2007-2015,Propiedad con hipoteca,ine_responde,0.681944,0.646695,0.717193
+2007-2015,Propiedad con hipoteca,opinion,0.728823,0.691309,0.766338
+2007-2015,Propiedad con hipoteca,diferencia,0.046879,0.033582,0.060177

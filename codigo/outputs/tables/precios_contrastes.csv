@@ -1,0 +1,43 @@
+variante,hogares,sistema,contraste,F,gl1,gl2,p
+Principal,47895,Inquilinos,Homogeneidad,1.803181,4,13,0.188425
+Principal,47895,Inquilinos,Simetría,0.431156,6,11,0.843492
+Principal,47895,Inquilinos,Homogeneidad y simetría,1.306461,10,7,0.3717
+Principal,47895,Inquilinos,Precio del alquiler,2.068435,3,14,0.150518
+Principal,342736,Propietarios,Precio del alquiler,0.25622,3,14,0.855642
+Principal,342736,Diferencia,Precio del alquiler,1.978062,3,14,0.163656
+Tendencia común,47895,Inquilinos,Homogeneidad,3.822945,4,13,0.028796
+Tendencia común,47895,Inquilinos,Simetría,6.010547,6,11,0.005298
+Tendencia común,47895,Inquilinos,Homogeneidad y simetría,10.598688,10,7,0.002444
+Tendencia común,47895,Inquilinos,Precio del alquiler,2.516665,3,14,0.100491
+Tendencia común,342736,Propietarios,Precio del alquiler,6.31229,3,14,0.006238
+Tendencia común,342736,Diferencia,Precio del alquiler,0.701966,3,14,0.566403
+Tendencias propias,47895,Inquilinos,Homogeneidad,1.109115,4,13,0.393574
+Tendencias propias,47895,Inquilinos,Simetría,0.969339,6,11,0.488259
+Tendencias propias,47895,Inquilinos,Homogeneidad y simetría,0.589183,10,7,0.783983
+Tendencias propias,47895,Inquilinos,Precio del alquiler,1.712484,3,14,0.210159
+Tendencias propias,342736,Propietarios,Precio del alquiler,0.743268,3,14,0.543872
+Tendencias propias,342736,Diferencia,Precio del alquiler,1.568928,3,14,0.241176
+Gasto instrumentado,47851,Inquilinos,Homogeneidad,1.861553,4,13,0.177385
+Gasto instrumentado,47851,Inquilinos,Simetría,0.41005,6,11,0.857527
+Gasto instrumentado,47851,Inquilinos,Homogeneidad y simetría,1.068412,10,7,0.479914
+Gasto instrumentado,47851,Inquilinos,Precio del alquiler,2.204836,3,14,0.132845
+Gasto instrumentado,342655,Propietarios,Precio del alquiler,0.277265,3,14,0.84086
+Gasto instrumentado,342655,Diferencia,Precio del alquiler,1.62135,3,14,0.229308
+Sin 2020 ni 2021,43528,Inquilinos,Homogeneidad,3.406368,4,13,0.040956
+Sin 2020 ni 2021,43528,Inquilinos,Simetría,0.796583,6,11,0.591841
+Sin 2020 ni 2021,43528,Inquilinos,Homogeneidad y simetría,2.007319,10,7,0.183688
+Sin 2020 ni 2021,43528,Inquilinos,Precio del alquiler,1.071151,3,14,0.392945
+Sin 2020 ni 2021,311359,Propietarios,Precio del alquiler,0.058862,3,14,0.980509
+Sin 2020 ni 2021,311359,Diferencia,Precio del alquiler,1.08953,3,14,0.385846
+De 2016 a 2025,25938,Inquilinos,Homogeneidad,0.857911,4,13,0.514226
+De 2016 a 2025,25938,Inquilinos,Simetría,1.888,6,11,0.170931
+De 2016 a 2025,25938,Inquilinos,Homogeneidad y simetría,2.65397,10,7,0.104045
+De 2016 a 2025,25938,Inquilinos,Precio del alquiler,12.710581,3,14,0.000277
+De 2016 a 2025,163636,Propietarios,Precio del alquiler,0.993237,3,14,0.42455
+De 2016 a 2025,163636,Diferencia,Precio del alquiler,5.333292,3,14,0.011639
+Índice fiscal (IPVA),31038,Inquilinos,Homogeneidad,1.584624,4,11,0.246467
+Índice fiscal (IPVA),31038,Inquilinos,Simetría,2.203237,6,9,0.138038
+Índice fiscal (IPVA),31038,Inquilinos,Homogeneidad y simetría,5.818086,10,5,0.032814
+Índice fiscal (IPVA),31038,Inquilinos,Precio del alquiler,2.458685,3,12,0.112997
+Índice fiscal (IPVA),203646,Propietarios,Precio del alquiler,3.480837,3,12,0.050353
+Índice fiscal (IPVA),203646,Diferencia,Precio del alquiler,0.18574,3,12,0.904052

@@ -1,0 +1,31 @@
+version,hogares,medida,bien,valor,error,desde,hasta
+Entre zonas,31018,gasto,alquiler,0.702422,0.037096,0.622859,0.781986
+Entre zonas,31018,gasto,energia,0.536251,0.014307,0.505566,0.566936
+Entre zonas,31018,gasto,alimentos,0.645184,0.019077,0.604267,0.6861
+Entre zonas,31018,gasto,transporte,1.369226,0.045618,1.271384,1.467068
+Entre zonas,31018,gasto,resto,1.319683,0.018297,1.28044,1.358926
+Entre zonas,31018,marshall_alquiler,alquiler,-0.615943,0.179074,-1.000017,-0.231868
+Entre zonas,31018,marshall_alquiler,energia,-0.290577,0.177589,-0.671466,0.090313
+Entre zonas,31018,marshall_alquiler,alimentos,-0.103951,0.092878,-0.303155,0.095253
+Entre zonas,31018,marshall_alquiler,transporte,-0.320662,0.236761,-0.828464,0.18714
+Entre zonas,31018,marshall_alquiler,resto,-0.115891,0.069498,-0.26495,0.033168
+Entre zonas,31018,hicks_alquiler,alquiler,-0.414491,0.175603,-0.791121,-0.03786
+Entre zonas,31018,hicks_alquiler,energia,-0.136782,0.175659,-0.513533,0.239969
+Entre zonas,31018,hicks_alquiler,alimentos,0.081085,0.096715,-0.126348,0.288519
+Entre zonas,31018,hicks_alquiler,transporte,0.072027,0.234801,-0.431572,0.575625
+Entre zonas,31018,hicks_alquiler,resto,0.262589,0.065938,0.121166,0.404012
+En el tiempo,31018,gasto,alquiler,0.699364,0.036191,0.621742,0.776987
+En el tiempo,31018,gasto,energia,0.541769,0.014027,0.511683,0.571855
+En el tiempo,31018,gasto,alimentos,0.642727,0.019294,0.601345,0.684109
+En el tiempo,31018,gasto,transporte,1.37399,0.044284,1.27901,1.46897
+En el tiempo,31018,gasto,resto,1.321004,0.017382,1.283723,1.358285
+En el tiempo,31018,marshall_alquiler,alquiler,-0.790107,0.263508,-1.355276,-0.224937
+En el tiempo,31018,marshall_alquiler,energia,-0.044335,0.207165,-0.488659,0.399989
+En el tiempo,31018,marshall_alquiler,alimentos,-0.018402,0.127924,-0.292771,0.255967
+En el tiempo,31018,marshall_alquiler,transporte,-0.542516,0.288328,-1.160918,0.075886
+En el tiempo,31018,marshall_alquiler,resto,0.002585,0.21878,-0.466652,0.471821
+En el tiempo,31018,hicks_alquiler,alquiler,-0.589532,0.258766,-1.144529,-0.034534
+En el tiempo,31018,hicks_alquiler,energia,0.111043,0.20791,-0.334881,0.556966
+En el tiempo,31018,hicks_alquiler,alimentos,0.16593,0.125829,-0.103947,0.435807
+En el tiempo,31018,hicks_alquiler,transporte,-0.148461,0.283601,-0.756725,0.459803
+En el tiempo,31018,hicks_alquiler,resto,0.381444,0.217971,-0.086057,0.848944

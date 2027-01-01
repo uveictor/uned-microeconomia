@@ -1,0 +1,260 @@
+variante,hogares,medida,bien,valor,error,desde,hasta
+Principal,47895,cuota,alquiler,0.280592,0.009479,0.260498,0.300686
+Principal,47895,cuota,energia,0.044894,0.001299,0.04214,0.047648
+Principal,47895,cuota,alimentos,0.164279,0.007052,0.14933,0.179229
+Principal,47895,cuota,transporte,0.104634,0.003333,0.097569,0.1117
+Principal,47895,cuota,resto,0.4056,0.003654,0.397855,0.413345
+Principal,47895,gasto,alquiler,0.581996,0.025434,0.528078,0.635913
+Principal,47895,gasto,energia,0.467264,0.014937,0.4356,0.498929
+Principal,47895,gasto,alimentos,0.71856,0.014349,0.688142,0.748978
+Principal,47895,gasto,transporte,1.748506,0.047967,1.64682,1.850193
+Principal,47895,gasto,resto,1.269035,0.011443,1.244777,1.293292
+Principal,47895,marshall,alquiler,-0.651519,0.496598,-1.704259,0.401221
+Principal,47895,marshall,energia,-1.0081,0.305125,-1.654935,-0.361264
+Principal,47895,marshall,alimentos,-1.340315,0.845896,-3.133535,0.452905
+Principal,47895,marshall,transporte,-1.018924,0.926764,-2.983576,0.945729
+Principal,47895,marshall,resto,-1.300376,0.434579,-2.221641,-0.37911
+Principal,47895,hicks,alquiler,-0.488216,0.488486,-1.52376,0.547329
+Principal,47895,hicks,energia,-0.987122,0.305067,-1.633835,-0.340409
+Principal,47895,hicks,alimentos,-1.222271,0.842141,-3.00753,0.562989
+Principal,47895,hicks,transporte,-0.83597,0.928473,-2.804245,1.132306
+Principal,47895,hicks,resto,-0.785655,0.4351,-1.708026,0.136715
+Principal,47895,marshall_alquiler,alquiler,-0.651519,0.496598,-1.704259,0.401221
+Principal,47895,marshall_alquiler,energia,-0.292081,0.318126,-0.966478,0.382317
+Principal,47895,marshall_alquiler,alimentos,-0.072466,0.328578,-0.76902,0.624089
+Principal,47895,marshall_alquiler,transporte,0.010367,0.94828,-1.999897,2.020631
+Principal,47895,marshall_alquiler,resto,-0.182072,0.286445,-0.789308,0.425163
+Principal,47895,hicks_alquiler,alquiler,-0.488216,0.488486,-1.52376,0.547329
+Principal,47895,hicks_alquiler,energia,-0.16097,0.318386,-0.835918,0.513979
+Principal,47895,hicks_alquiler,alimentos,0.129157,0.325342,-0.560537,0.81885
+Principal,47895,hicks_alquiler,transporte,0.500984,0.961758,-1.537852,2.539821
+Principal,47895,hicks_alquiler,resto,0.174009,0.292757,-0.446608,0.794626
+Principal,47895,renta_alquiler,alquiler,0.163303,0.010899,0.140198,0.186409
+Principal,47895,renta_alquiler,energia,0.131111,0.005523,0.119403,0.142819
+Principal,47895,renta_alquiler,alimentos,0.201622,0.007791,0.185106,0.218138
+Principal,47895,renta_alquiler,transporte,0.490617,0.01753,0.453454,0.52778
+Principal,47895,renta_alquiler,resto,0.356081,0.013959,0.326489,0.385674
+Principal,47895,autovalor,Slutsky,-0.01998,0.071044,-0.170586,0.130626
+Principal,47895,demas_alquiler,demás,-0.135919,0.183769,-0.525491,0.253654
+Tendencia común,47895,cuota,alquiler,0.280592,0.009479,0.260498,0.300686
+Tendencia común,47895,cuota,energia,0.044894,0.001299,0.04214,0.047648
+Tendencia común,47895,cuota,alimentos,0.164279,0.007052,0.14933,0.179229
+Tendencia común,47895,cuota,transporte,0.104634,0.003333,0.097569,0.1117
+Tendencia común,47895,cuota,resto,0.4056,0.003654,0.397855,0.413345
+Tendencia común,47895,gasto,alquiler,0.582226,0.02545,0.528275,0.636177
+Tendencia común,47895,gasto,energia,0.465353,0.015641,0.432197,0.49851
+Tendencia común,47895,gasto,alimentos,0.718291,0.014688,0.687153,0.74943
+Tendencia común,47895,gasto,transporte,1.748565,0.04676,1.649438,1.847693
+Tendencia común,47895,gasto,resto,1.269181,0.011805,1.244155,1.294207
+Tendencia común,47895,marshall,alquiler,-0.23183,0.311711,-0.892627,0.428968
+Tendencia común,47895,marshall,energia,-0.567784,0.123295,-0.829158,-0.306409
+Tendencia común,47895,marshall,alimentos,-0.81446,0.201172,-1.240926,-0.387994
+Tendencia común,47895,marshall,transporte,-0.83678,0.45016,-1.791077,0.117517
+Tendencia común,47895,marshall,resto,-0.726976,0.308333,-1.380612,-0.073339
+Tendencia común,47895,hicks,alquiler,-0.068462,0.302428,-0.70958,0.572656
+Tendencia común,47895,hicks,energia,-0.546892,0.123556,-0.808819,-0.284965
+Tendencia común,47895,hicks,alimentos,-0.696459,0.203748,-1.128385,-0.264533
+Tendencia común,47895,hicks,transporte,-0.65382,0.454422,-1.617152,0.309513
+Tendencia común,47895,hicks,resto,-0.212196,0.308824,-0.866872,0.442481
+Tendencia común,47895,marshall_alquiler,alquiler,-0.23183,0.311711,-0.892627,0.428968
+Tendencia común,47895,marshall_alquiler,energia,0.430517,0.241945,-0.082383,0.943417
+Tendencia común,47895,marshall_alquiler,alimentos,-0.029702,0.174736,-0.400127,0.340722
+Tendencia común,47895,marshall_alquiler,transporte,-0.410552,0.342488,-1.136594,0.31549
+Tendencia común,47895,marshall_alquiler,resto,-0.461126,0.233742,-0.956637,0.034384
+Tendencia común,47895,hicks_alquiler,alquiler,-0.068462,0.302428,-0.70958,0.572656
+Tendencia común,47895,hicks_alquiler,energia,0.561092,0.246307,0.038944,1.083239
+Tendencia común,47895,hicks_alquiler,alimentos,0.171845,0.173082,-0.195073,0.538762
+Tendencia común,47895,hicks_alquiler,transporte,0.080082,0.356182,-0.67499,0.835154
+Tendencia común,47895,hicks_alquiler,resto,-0.105004,0.23471,-0.602568,0.39256
+Tendencia común,47895,renta_alquiler,alquiler,0.163368,0.010892,0.140278,0.186458
+Tendencia común,47895,renta_alquiler,energia,0.130575,0.005625,0.118651,0.142498
+Tendencia común,47895,renta_alquiler,alimentos,0.201547,0.007828,0.184953,0.218141
+Tendencia común,47895,renta_alquiler,transporte,0.490634,0.017285,0.45399,0.527277
+Tendencia común,47895,renta_alquiler,resto,0.356122,0.014004,0.326436,0.385808
+Tendencia común,47895,autovalor,Slutsky,0.025336,0.156413,-0.306244,0.356916
+Tendencia común,47895,demas_alquiler,demás,-0.299611,0.112924,-0.539,-0.060222
+Tendencias propias,47895,cuota,alquiler,0.280592,0.009479,0.260498,0.300686
+Tendencias propias,47895,cuota,energia,0.044894,0.001299,0.04214,0.047648
+Tendencias propias,47895,cuota,alimentos,0.164279,0.007052,0.14933,0.179229
+Tendencias propias,47895,cuota,transporte,0.104634,0.003333,0.097569,0.1117
+Tendencias propias,47895,cuota,resto,0.4056,0.003654,0.397855,0.413345
+Tendencias propias,47895,gasto,alquiler,0.582026,0.025527,0.52791,0.636141
+Tendencias propias,47895,gasto,energia,0.467584,0.014695,0.436433,0.498735
+Tendencias propias,47895,gasto,alimentos,0.717958,0.014296,0.687652,0.748264
+Tendencias propias,47895,gasto,transporte,1.749588,0.04821,1.647388,1.851787
+Tendencias propias,47895,gasto,resto,1.268944,0.011617,1.244316,1.293571
+Tendencias propias,47895,marshall,alquiler,-0.579393,0.439334,-1.510739,0.351953
+Tendencias propias,47895,marshall,energia,-0.935915,0.48752,-1.969411,0.097581
+Tendencias propias,47895,marshall,alimentos,-1.509586,0.61083,-2.804488,-0.214684
+Tendencias propias,47895,marshall,transporte,-0.997176,0.719562,-2.522579,0.528226
+Tendencias propias,47895,marshall,resto,-1.426389,0.730562,-2.975111,0.122332
+Tendencias propias,47895,hicks,alquiler,-0.416081,0.431801,-1.331458,0.499297
+Tendencias propias,47895,hicks,energia,-0.914923,0.48724,-1.947826,0.117979
+Tendencias propias,47895,hicks,alimentos,-1.39164,0.607946,-2.680428,-0.102852
+Tendencias propias,47895,hicks,transporte,-0.814109,0.722448,-2.345631,0.717412
+Tendencias propias,47895,hicks,resto,-0.911706,0.731141,-2.461655,0.638243
+Tendencias propias,47895,marshall_alquiler,alquiler,-0.579393,0.439334,-1.510739,0.351953
+Tendencias propias,47895,marshall_alquiler,energia,-0.129896,0.406013,-0.990605,0.730813
+Tendencias propias,47895,marshall_alquiler,alimentos,0.081079,0.492101,-0.962129,1.124287
+Tendencias propias,47895,marshall_alquiler,transporte,-0.700048,0.819397,-2.437092,1.036997
+Tendencias propias,47895,marshall_alquiler,resto,-0.128842,0.383894,-0.94266,0.684977
+Tendencias propias,47895,hicks_alquiler,alquiler,-0.416081,0.431801,-1.331458,0.499297
+Tendencias propias,47895,hicks_alquiler,energia,0.001304,0.405373,-0.858047,0.860656
+Tendencias propias,47895,hicks_alquiler,alimentos,0.282533,0.487899,-0.751766,1.316831
+Tendencias propias,47895,hicks_alquiler,transporte,-0.209127,0.831407,-1.971632,1.553377
+Tendencias propias,47895,hicks_alquiler,resto,0.227214,0.391314,-0.602335,1.056763
+Tendencias propias,47895,renta_alquiler,alquiler,0.163312,0.010851,0.140309,0.186315
+Tendencias propias,47895,renta_alquiler,energia,0.1312,0.005514,0.11951,0.142891
+Tendencias propias,47895,renta_alquiler,alimentos,0.201453,0.007769,0.184984,0.217923
+Tendencias propias,47895,renta_alquiler,transporte,0.490921,0.017687,0.453425,0.528416
+Tendencias propias,47895,renta_alquiler,resto,0.356056,0.014018,0.326339,0.385772
+Tendencias propias,47895,autovalor,Slutsky,-0.040774,0.100369,-0.253547,0.172
+Tendencias propias,47895,demas_alquiler,demás,-0.16405,0.161755,-0.506956,0.178855
+Gasto instrumentado,47851,cuota,alquiler,0.28049,0.009519,0.260311,0.300669
+Gasto instrumentado,47851,cuota,energia,0.044881,0.001297,0.042131,0.04763
+Gasto instrumentado,47851,cuota,alimentos,0.164223,0.007067,0.149242,0.179204
+Gasto instrumentado,47851,cuota,transporte,0.104702,0.00334,0.09762,0.111783
+Gasto instrumentado,47851,cuota,resto,0.405705,0.003671,0.397923,0.413487
+Gasto instrumentado,47851,gasto,alquiler,0.713642,0.037175,0.634835,0.792448
+Gasto instrumentado,47851,gasto,energia,0.529116,0.009531,0.508911,0.549321
+Gasto instrumentado,47851,gasto,alimentos,0.621815,0.019138,0.581244,0.662385
+Gasto instrumentado,47851,gasto,transporte,1.380046,0.039867,1.295531,1.464562
+Gasto instrumentado,47851,gasto,resto,1.305073,0.014903,1.273481,1.336665
+Gasto instrumentado,47851,marshall,alquiler,-0.616019,0.47756,-1.628401,0.396362
+Gasto instrumentado,47851,marshall,energia,-1.021638,0.299101,-1.655704,-0.387572
+Gasto instrumentado,47851,marshall,alimentos,-1.327365,0.887656,-3.209112,0.554381
+Gasto instrumentado,47851,marshall,transporte,-0.670275,0.869021,-2.512518,1.171968
+Gasto instrumentado,47851,marshall,resto,-1.300398,0.45035,-2.255097,-0.345699
+Gasto instrumentado,47851,hicks,alquiler,-0.41585,0.465874,-1.403459,0.571759
+Gasto instrumentado,47851,hicks,energia,-0.997891,0.299369,-1.632524,-0.363257
+Gasto instrumentado,47851,hicks,alimentos,-1.225249,0.88434,-3.099966,0.649467
+Gasto instrumentado,47851,hicks,transporte,-0.525782,0.870451,-2.371055,1.319491
+Gasto instrumentado,47851,hicks,resto,-0.770924,0.450533,-1.726011,0.184164
+Gasto instrumentado,47851,marshall_alquiler,alquiler,-0.616019,0.47756,-1.628401,0.396362
+Gasto instrumentado,47851,marshall_alquiler,energia,-0.279054,0.326437,-0.97107,0.412962
+Gasto instrumentado,47851,marshall_alquiler,alimentos,-0.091659,0.330903,-0.793142,0.609823
+Gasto instrumentado,47851,marshall_alquiler,transporte,-0.163585,0.90175,-2.075211,1.74804
+Gasto instrumentado,47851,marshall_alquiler,resto,-0.155281,0.289422,-0.768828,0.458266
+Gasto instrumentado,47851,hicks_alquiler,alquiler,-0.41585,0.465874,-1.403459,0.571759
+Gasto instrumentado,47851,hicks_alquiler,energia,-0.130642,0.328183,-0.826359,0.565075
+Gasto instrumentado,47851,hicks_alquiler,alimentos,0.082753,0.326978,-0.610409,0.775916
+Gasto instrumentado,47851,hicks_alquiler,transporte,0.223504,0.911832,-1.709494,2.156502
+Gasto instrumentado,47851,hicks_alquiler,resto,0.210779,0.294057,-0.412594,0.834151
+Gasto instrumentado,47851,renta_alquiler,alquiler,0.200169,0.015537,0.167233,0.233105
+Gasto instrumentado,47851,renta_alquiler,energia,0.148412,0.006051,0.135584,0.16124
+Gasto instrumentado,47851,renta_alquiler,alimentos,0.174413,0.006859,0.159872,0.188953
+Gasto instrumentado,47851,renta_alquiler,transporte,0.387089,0.01353,0.358406,0.415772
+Gasto instrumentado,47851,renta_alquiler,resto,0.36606,0.011354,0.34199,0.39013
+Gasto instrumentado,47851,autovalor,Slutsky,-0.015067,0.095366,-0.217233,0.1871
+Gasto instrumentado,47851,demas_alquiler,demás,-0.149689,0.176005,-0.522802,0.223424
+Sin 2020 ni 2021,43528,cuota,alquiler,0.275235,0.009409,0.255289,0.29518
+Sin 2020 ni 2021,43528,cuota,energia,0.044288,0.001269,0.041597,0.046978
+Sin 2020 ni 2021,43528,cuota,alimentos,0.163116,0.007018,0.148239,0.177992
+Sin 2020 ni 2021,43528,cuota,transporte,0.107043,0.003324,0.099996,0.114089
+Sin 2020 ni 2021,43528,cuota,resto,0.410319,0.00359,0.402708,0.41793
+Sin 2020 ni 2021,43528,gasto,alquiler,0.586465,0.026016,0.531314,0.641616
+Sin 2020 ni 2021,43528,gasto,energia,0.46789,0.018328,0.429036,0.506743
+Sin 2020 ni 2021,43528,gasto,alimentos,0.704975,0.015087,0.672991,0.736958
+Sin 2020 ni 2021,43528,gasto,transporte,1.727171,0.054833,1.610929,1.843412
+Sin 2020 ni 2021,43528,gasto,resto,1.262407,0.009665,1.241918,1.282895
+Sin 2020 ni 2021,43528,marshall,alquiler,-0.623997,0.473657,-1.628104,0.380111
+Sin 2020 ni 2021,43528,marshall,energia,-0.669067,0.349069,-1.40906,0.070925
+Sin 2020 ni 2021,43528,marshall,alimentos,-1.362107,0.778635,-3.01274,0.288525
+Sin 2020 ni 2021,43528,marshall,transporte,-0.937225,1.158712,-3.393585,1.519135
+Sin 2020 ni 2021,43528,marshall,resto,-1.345852,0.487446,-2.379192,-0.312512
+Sin 2020 ni 2021,43528,hicks,alquiler,-0.462581,0.465883,-1.450208,0.525047
+Sin 2020 ni 2021,43528,hicks,energia,-0.648346,0.348807,-1.387784,0.091093
+Sin 2020 ni 2021,43528,hicks,alimentos,-1.247115,0.774493,-2.888967,0.394737
+Sin 2020 ni 2021,43528,hicks,transporte,-0.752344,1.159131,-3.209593,1.704904
+Sin 2020 ni 2021,43528,hicks,resto,-0.827862,0.487709,-1.86176,0.206035
+Sin 2020 ni 2021,43528,marshall_alquiler,alquiler,-0.623997,0.473657,-1.628104,0.380111
+Sin 2020 ni 2021,43528,marshall_alquiler,energia,-0.15118,0.382618,-0.962294,0.659935
+Sin 2020 ni 2021,43528,marshall_alquiler,alimentos,-0.00696,0.319944,-0.685212,0.671292
+Sin 2020 ni 2021,43528,marshall_alquiler,transporte,-0.352702,0.969908,-2.408814,1.703411
+Sin 2020 ni 2021,43528,marshall_alquiler,resto,-0.141121,0.30548,-0.78871,0.506469
+Sin 2020 ni 2021,43528,hicks_alquiler,alquiler,-0.462581,0.465883,-1.450208,0.525047
+Sin 2020 ni 2021,43528,hicks_alquiler,energia,-0.0224,0.381735,-0.831643,0.786843
+Sin 2020 ni 2021,43528,hicks_alquiler,alimentos,0.187074,0.316114,-0.483057,0.857204
+Sin 2020 ni 2021,43528,hicks_alquiler,transporte,0.122676,0.986313,-1.968215,2.213567
+Sin 2020 ni 2021,43528,hicks_alquiler,resto,0.206338,0.310175,-0.451205,0.86388
+Sin 2020 ni 2021,43528,renta_alquiler,alquiler,0.161416,0.010611,0.138922,0.183909
+Sin 2020 ni 2021,43528,renta_alquiler,energia,0.12878,0.005631,0.116842,0.140717
+Sin 2020 ni 2021,43528,renta_alquiler,alimentos,0.194034,0.008354,0.176324,0.211744
+Sin 2020 ni 2021,43528,renta_alquiler,transporte,0.475378,0.019284,0.434497,0.516258
+Sin 2020 ni 2021,43528,renta_alquiler,resto,0.347458,0.013528,0.31878,0.376136
+Sin 2020 ni 2021,43528,autovalor,Slutsky,-0.014958,0.103873,-0.23516,0.205244
+Sin 2020 ni 2021,43528,demas_alquiler,demás,-0.14279,0.170131,-0.503451,0.217871
+De 2016 a 2025,25938,cuota,alquiler,0.293082,0.009709,0.2725,0.313664
+De 2016 a 2025,25938,cuota,energia,0.047229,0.001362,0.044341,0.050116
+De 2016 a 2025,25938,cuota,alimentos,0.164682,0.006733,0.150409,0.178956
+De 2016 a 2025,25938,cuota,transporte,0.099619,0.003097,0.093053,0.106185
+De 2016 a 2025,25938,cuota,resto,0.395388,0.00338,0.388224,0.402553
+De 2016 a 2025,25938,gasto,alquiler,0.535199,0.026007,0.480067,0.590331
+De 2016 a 2025,25938,gasto,energia,0.422573,0.015793,0.389094,0.456052
+De 2016 a 2025,25938,gasto,alimentos,0.794953,0.016977,0.758964,0.830942
+De 2016 a 2025,25938,gasto,transporte,1.853602,0.030452,1.789046,1.918158
+De 2016 a 2025,25938,gasto,resto,1.283844,0.01202,1.258362,1.309326
+De 2016 a 2025,25938,marshall,alquiler,0.262249,0.404194,-0.594603,1.119102
+De 2016 a 2025,25938,marshall,energia,-1.012243,0.449471,-1.965078,-0.059407
+De 2016 a 2025,25938,marshall,alimentos,-0.930318,0.790186,-2.605438,0.744802
+De 2016 a 2025,25938,marshall,transporte,-0.743915,1.508593,-3.94199,2.454159
+De 2016 a 2025,25938,marshall,resto,-1.042752,0.878071,-2.904179,0.818674
+De 2016 a 2025,25938,hicks,alquiler,0.419106,0.40925,-0.448466,1.286678
+De 2016 a 2025,25938,hicks,energia,-0.992285,0.449353,-1.94487,-0.039701
+De 2016 a 2025,25938,hicks,alimentos,-0.799403,0.787549,-2.468933,0.870127
+De 2016 a 2025,25938,hicks,transporte,-0.559262,1.506797,-3.753528,2.635005
+De 2016 a 2025,25938,hicks,resto,-0.535135,0.878202,-2.39684,1.32657
+De 2016 a 2025,25938,marshall_alquiler,alquiler,0.262249,0.404194,-0.594603,1.119102
+De 2016 a 2025,25938,marshall_alquiler,energia,0.151352,1.117574,-2.2178,2.520504
+De 2016 a 2025,25938,marshall_alquiler,alimentos,-0.119427,0.881856,-1.988878,1.750024
+De 2016 a 2025,25938,marshall_alquiler,transporte,-1.219991,0.448837,-2.171484,-0.268499
+De 2016 a 2025,25938,marshall_alquiler,resto,-0.596601,0.430858,-1.509978,0.316777
+De 2016 a 2025,25938,hicks_alquiler,alquiler,0.419106,0.40925,-0.448466,1.286678
+De 2016 a 2025,25938,hicks_alquiler,energia,0.2752,1.118473,-2.095857,2.646258
+De 2016 a 2025,25938,hicks_alquiler,alimentos,0.11356,0.875082,-1.741532,1.968651
+De 2016 a 2025,25938,hicks_alquiler,transporte,-0.676734,0.442865,-1.615566,0.262098
+De 2016 a 2025,25938,hicks_alquiler,resto,-0.220329,0.434612,-1.141666,0.701008
+De 2016 a 2025,25938,renta_alquiler,alquiler,0.156857,0.011811,0.13182,0.181894
+De 2016 a 2025,25938,renta_alquiler,energia,0.123848,0.004483,0.114345,0.133352
+De 2016 a 2025,25938,renta_alquiler,alimentos,0.232986,0.007296,0.217519,0.248454
+De 2016 a 2025,25938,renta_alquiler,transporte,0.543257,0.018541,0.503952,0.582562
+De 2016 a 2025,25938,renta_alquiler,resto,0.376272,0.014354,0.345843,0.4067
+De 2016 a 2025,25938,autovalor,Slutsky,0.182442,0.183447,-0.206449,0.571332
+De 2016 a 2025,25938,demas_alquiler,demás,-0.523317,0.178449,-0.901613,-0.145022
+Índice fiscal (IPVA),31038,cuota,alquiler,0.286841,0.009736,0.265959,0.307722
+Índice fiscal (IPVA),31038,cuota,energia,0.047364,0.001484,0.04418,0.050548
+Índice fiscal (IPVA),31038,cuota,alimentos,0.164112,0.007605,0.147802,0.180422
+Índice fiscal (IPVA),31038,cuota,transporte,0.10338,0.003556,0.095754,0.111005
+Índice fiscal (IPVA),31038,cuota,resto,0.398304,0.003725,0.390315,0.406292
+Índice fiscal (IPVA),31038,gasto,alquiler,0.573293,0.027928,0.513393,0.633193
+Índice fiscal (IPVA),31038,gasto,energia,0.461813,0.017374,0.424551,0.499076
+Índice fiscal (IPVA),31038,gasto,alimentos,0.740093,0.017698,0.702135,0.778052
+Índice fiscal (IPVA),31038,gasto,transporte,1.748892,0.051706,1.637995,1.85979
+Índice fiscal (IPVA),31038,gasto,resto,1.284008,0.015749,1.250229,1.317787
+Índice fiscal (IPVA),31038,marshall,alquiler,-0.110146,0.479928,-1.139488,0.919197
+Índice fiscal (IPVA),31038,marshall,energia,-1.340995,0.379289,-2.154489,-0.527502
+Índice fiscal (IPVA),31038,marshall,alimentos,-1.663242,0.682074,-3.126145,-0.200339
+Índice fiscal (IPVA),31038,marshall,transporte,-0.70455,0.883424,-2.599305,1.190205
+Índice fiscal (IPVA),31038,marshall,resto,-1.50225,0.756889,-3.125616,0.121117
+Índice fiscal (IPVA),31038,hicks,alquiler,0.054298,0.481033,-0.977416,1.086012
+Índice fiscal (IPVA),31038,hicks,energia,-1.319122,0.379757,-2.13362,-0.504623
+Índice fiscal (IPVA),31038,hicks,alimentos,-1.541784,0.678023,-2.995999,-0.087568
+Índice fiscal (IPVA),31038,hicks,transporte,-0.52375,0.886805,-2.425759,1.378258
+Índice fiscal (IPVA),31038,hicks,resto,-0.990825,0.75489,-2.609902,0.628252
+Índice fiscal (IPVA),31038,marshall_alquiler,alquiler,-0.110146,0.479928,-1.139488,0.919197
+Índice fiscal (IPVA),31038,marshall_alquiler,energia,-0.07447,0.629341,-1.424273,1.275333
+Índice fiscal (IPVA),31038,marshall_alquiler,alimentos,-0.217391,0.408502,-1.093541,0.658758
+Índice fiscal (IPVA),31038,marshall_alquiler,transporte,-0.951992,0.881495,-2.842611,0.938627
+Índice fiscal (IPVA),31038,marshall_alquiler,resto,-0.295318,0.494472,-1.355854,0.765219
+Índice fiscal (IPVA),31038,hicks_alquiler,alquiler,0.054298,0.481033,-0.977416,1.086012
+Índice fiscal (IPVA),31038,hicks_alquiler,energia,0.057997,0.628869,-1.290792,1.406786
+Índice fiscal (IPVA),31038,hicks_alquiler,alimentos,-0.005103,0.403691,-0.870934,0.860729
+Índice fiscal (IPVA),31038,hicks_alquiler,transporte,-0.450339,0.886139,-2.350918,1.45024
+Índice fiscal (IPVA),31038,hicks_alquiler,resto,0.072988,0.494237,-0.987045,1.133021
+Índice fiscal (IPVA),31038,renta_alquiler,alquiler,0.164444,0.011507,0.139763,0.189125
+Índice fiscal (IPVA),31038,renta_alquiler,energia,0.132467,0.005229,0.121252,0.143681
+Índice fiscal (IPVA),31038,renta_alquiler,alimentos,0.212289,0.008365,0.194347,0.230231
+Índice fiscal (IPVA),31038,renta_alquiler,transporte,0.501653,0.016415,0.466447,0.536859
+Índice fiscal (IPVA),31038,renta_alquiler,resto,0.368306,0.015623,0.334798,0.401814
+Índice fiscal (IPVA),31038,autovalor,Slutsky,0.048091,0.165233,-0.306298,0.40248
+Índice fiscal (IPVA),31038,demas_alquiler,demás,-0.357909,0.196148,-0.778605,0.062786

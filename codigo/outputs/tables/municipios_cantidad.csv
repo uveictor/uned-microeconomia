@@ -1,0 +1,13 @@
+version,hogares,medida,bien,valor,error,desde,hasta
+Entre zonas,29395,Alquiler por metro,precio,1.007464,0.428182,0.089106,1.925823
+Entre zonas,29395,Alquiler por metro,gasto,0.358579,0.020737,0.314102,0.403057
+Entre zonas,29395,Metros,precio,-0.426134,0.071408,-0.579288,-0.272979
+Entre zonas,29395,Metros,gasto,0.252314,0.015296,0.219508,0.28512
+Entre zonas,29395,Alquiler,precio,0.581331,0.387781,-0.250377,1.413038
+Entre zonas,29395,Alquiler,gasto,0.610893,0.027614,0.551667,0.67012
+En el tiempo,29395,Alquiler por metro,precio,0.556914,0.389929,-0.2794,1.393228
+En el tiempo,29395,Alquiler por metro,gasto,0.352267,0.020866,0.307514,0.39702
+En el tiempo,29395,Metros,precio,-0.237916,0.19419,-0.654412,0.17858
+En el tiempo,29395,Metros,gasto,0.251766,0.014956,0.219688,0.283844
+En el tiempo,29395,Alquiler,precio,0.318998,0.314812,-0.356206,0.994202
+En el tiempo,29395,Alquiler,gasto,0.604033,0.027835,0.544332,0.663734

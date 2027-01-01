@@ -1,0 +1,7 @@
+parametro,Alimentos,Vivienda,Transporte,Recreación,Alimentos_error,Vivienda_error,Transporte_error,Recreación_error
+precio_Alimentos,-0.242,0.013,0.08,0.027,0.024,0.024,0.03,0.011
+precio_Vivienda,0.068,-0.075,0.007,0.033,0.025,0.026,0.031,0.012
+precio_Transporte,-0.004,-0.02,-0.144,0.008,0.023,0.024,0.029,0.011
+precio_Recreación,0.014,-0.041,0.042,-0.094,0.033,0.034,0.041,0.016
+precio_Otros,0.082,0.058,0.091,0.042,0.037,0.037,0.046,0.017
+mu,0.112,0.086,0.198,0.095,0.02,0.02,0.025,0.009

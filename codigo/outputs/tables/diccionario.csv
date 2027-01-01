@@ -1,0 +1,22 @@
+variable,contenido,uso
+NUMERO,Identificador del hogar dentro del año,Clave con el año; no enlaza hogares entre años
+FACTOR,Factor de elevación,"Pondera; divide una vez los importes, que vienen elevados"
+REGTEN,"Régimen de tenencia, de 1 a 6",Cuatro regímenes; seis en la robustez
+GASTOT,"Gasto total de consumo, con alquileres imputados",X en la definición A
+GASTMON,Gasto monetario,Eje de recursos
+GASTOTGR04,Gasto del grupo 04,Comprueba la suma de los códigos
+"CODIGO, GASTO",Gasto por código de cinco cifras (ECOICOP),Trece grupos y piezas del 04
+04210,Alquiler imputado de la vivienda principal en propiedad,Se quita en B y en C
+"04221, 04223",Alquiler imputado de otras viviendas a disposición del hogar,Se quita en C
+04222,Alquiler imputado de la vivienda principal cedida,Se quita en C
+UC2,"Unidades de consumo, escala de la OCDE modificada",Recursos por unidad de consumo
+"NMIEMB, NMIEM2",Miembros y menores de 14 años,Controles
+NUMOCUP,Miembros ocupados,Control
+"EDADSP, SEXOSP",Edad y sexo del sustentador principal,Controles
+"ESTUDREDSP, SITUREDSP",Estudios y actividad del sustentador principal,Controles
+"CCAA, TAMAMU",Comunidad autónoma y tamaño del municipio,Controles y estratos del bootstrap
+INTERIN,Intervalo de ingresos netos mensuales del hogar,"Eje de recursos, por su punto medio"
+IMPEXAC,Ingreso neto mensual exacto,Solo como comprobación
+SUPERF,Superficie de la vivienda,"Descriptiva y celdas de imputación; no es control, por ser posterior a la elección"
+VALOREST,Valor de la vivienda según el propietario,Contraste de la imputación (Proposición 5)
+"ZONARES, TIPOEDIF, NHABIT, ANNOCON","Entorno, tipo de edificio, habitaciones y antigüedad",Imputación hedónica a los inquilinos

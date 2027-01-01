@@ -1,0 +1,37 @@
+variante,medida,bien,valor,error,desde,hasta
+Principal,Inquilinos,alquiler,-0.057545,0.35468,-0.809432,0.694343
+Principal,Inquilinos,ingreso,0.538703,0.012817,0.511533,0.565873
+Principal,Propietarios,alquiler,0.003636,0.289347,-0.609752,0.617025
+Principal,Propietarios,ingreso,0.475799,0.007784,0.459297,0.4923
+Principal,Diferencia,alquiler,-0.061181,0.302488,-0.702427,0.580065
+Principal,Diferencia,ingreso,0.062904,0.011073,0.039431,0.086378
+Tendencia común,Inquilinos,alquiler,-0.093871,0.299092,-0.727917,0.540176
+Tendencia común,Inquilinos,ingreso,0.538755,0.012893,0.511423,0.566088
+Tendencia común,Propietarios,alquiler,-0.02309,0.19637,-0.439376,0.393195
+Tendencia común,Propietarios,ingreso,0.473679,0.007416,0.457958,0.4894
+Tendencia común,Diferencia,alquiler,-0.07078,0.246385,-0.593092,0.451532
+Tendencia común,Diferencia,ingreso,0.065076,0.011446,0.040811,0.089341
+Tendencias propias,Inquilinos,alquiler,-0.344093,0.432277,-1.26048,0.572293
+Tendencias propias,Inquilinos,ingreso,0.538309,0.013089,0.510562,0.566057
+Tendencias propias,Propietarios,alquiler,0.060114,0.265297,-0.50229,0.622518
+Tendencias propias,Propietarios,ingreso,0.475675,0.007809,0.45912,0.492229
+Tendencias propias,Diferencia,alquiler,-0.404207,0.324956,-1.093083,0.284669
+Tendencias propias,Diferencia,ingreso,0.062635,0.010953,0.039416,0.085853
+Sin 2020 ni 2021,Inquilinos,alquiler,-0.092409,0.342713,-0.818929,0.634111
+Sin 2020 ni 2021,Inquilinos,ingreso,0.541302,0.013771,0.512109,0.570495
+Sin 2020 ni 2021,Propietarios,alquiler,0.015645,0.290851,-0.600931,0.632222
+Sin 2020 ni 2021,Propietarios,ingreso,0.48129,0.007912,0.464518,0.498062
+Sin 2020 ni 2021,Diferencia,alquiler,-0.108054,0.309053,-0.763218,0.547109
+Sin 2020 ni 2021,Diferencia,ingreso,0.060012,0.01059,0.037563,0.082461
+De 2016 a 2025,Inquilinos,alquiler,-0.617779,1.490431,-3.777352,2.541794
+De 2016 a 2025,Inquilinos,ingreso,0.541129,0.014629,0.510118,0.572141
+De 2016 a 2025,Propietarios,alquiler,-0.458467,0.865409,-2.293051,1.376117
+De 2016 a 2025,Propietarios,ingreso,0.47054,0.007202,0.455271,0.485808
+De 2016 a 2025,Diferencia,alquiler,-0.159312,0.721203,-1.688193,1.36957
+De 2016 a 2025,Diferencia,ingreso,0.07059,0.010427,0.048484,0.092695
+Índice fiscal (IPVA),Inquilinos,alquiler,0.019564,0.73965,-1.566828,1.605956
+Índice fiscal (IPVA),Inquilinos,ingreso,0.544708,0.012377,0.518161,0.571255
+Índice fiscal (IPVA),Propietarios,alquiler,-0.157212,0.265007,-0.725595,0.41117
+Índice fiscal (IPVA),Propietarios,ingreso,0.476475,0.007921,0.459486,0.493464
+Índice fiscal (IPVA),Diferencia,alquiler,0.176776,0.569673,-1.04505,1.398603
+Índice fiscal (IPVA),Diferencia,ingreso,0.068233,0.012091,0.0423,0.094165

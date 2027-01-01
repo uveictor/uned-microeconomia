@@ -1,0 +1,47 @@
+parte,anyo,grupo,medida,valor,desde,hasta,lugares
+provincias,2024,,k,0.740656,0.526276,0.801392,52.0
+provincias,2024,,k_inversa,0.809381,0.67918,0.865065,52.0
+zonas,2024,,k,0.975665,0.850358,1.0539,79.0
+zonas,2024,,k_inversa,1.054005,0.954701,1.131867,79.0
+zonas,2025,,k,0.91664,0.803322,0.984205,79.0
+zonas,2025,,k_inversa,0.989577,0.892132,1.062114,79.0
+casas,2024,,k,0.548279,0.533469,0.563818,9657.0
+casas,2024,,k_inversa,0.951187,0.928538,0.976043,9657.0
+opinion,2024,Alquiler,pendiente,0.828545,0.756526,0.909115,83.0
+opinion,2024,Alquiler,exceso,0.12006,0.070541,0.163209,83.0
+opinion,2024,Propietarios,pendiente,0.881209,0.821895,0.945808,83.0
+opinion,2024,Propietarios,exceso,0.063968,0.033379,0.091639,83.0
+opinion,2024,Diferencia,pendiente,0.052664,-0.049847,0.133199,83.0
+opinion,2024,Diferencia,exceso,-0.056092,-0.107876,0.000554,83.0
+escalera,2024,Propiedad sin hipoteca,exageracion,0.042164,0.028541,0.058865,
+escalera,2024,Propiedad con hipoteca,exageracion,0.039091,0.022771,0.055189,
+escalera,2024,Propiedad sin hipoteca,sin_direccion_desde,0.005482,-0.245812,0.180373,
+escalera,2024,Propiedad sin hipoteca,sin_direccion_hasta,1.42289,1.34223,1.498859,
+escalera,2024,Propiedad sin hipoteca,techo,1.009226,0.901959,1.100307,
+escalera,2024,Propiedad sin hipoteca,techo_bajo,0.797522,0.704642,0.879094,
+escalera,2024,Propiedad sin hipoteca,techo_alto,1.032066,0.924063,1.123732,
+escalera,2024,Propiedad con hipoteca,sin_direccion_desde,0.134262,-0.049378,0.280865,
+escalera,2024,Propiedad con hipoteca,sin_direccion_hasta,1.363588,1.290509,1.44217,
+escalera,2024,Propiedad con hipoteca,techo,0.904055,0.811405,0.99492,
+escalera,2024,Propiedad con hipoteca,techo_bajo,0.662032,0.588567,0.740877,
+escalera,2024,Propiedad con hipoteca,techo_alto,0.929225,0.833094,1.019015,
+casas,2025,,k,0.564269,0.549283,0.578942,10172.0
+casas,2025,,k_inversa,1.028406,0.983983,1.076809,10172.0
+opinion,2025,Alquiler,pendiente,0.801026,0.713852,0.863941,83.0
+opinion,2025,Alquiler,exceso,0.084752,0.004595,0.164125,83.0
+opinion,2025,Propietarios,pendiente,0.920547,0.849233,1.019553,83.0
+opinion,2025,Propietarios,exceso,0.026097,-0.000682,0.049343,83.0
+opinion,2025,Diferencia,pendiente,0.119521,0.025403,0.249889,83.0
+opinion,2025,Diferencia,exceso,-0.058655,-0.149188,0.026926,83.0
+escalera,2025,Propiedad sin hipoteca,exageracion,0.025251,0.014056,0.037368,
+escalera,2025,Propiedad con hipoteca,exageracion,0.034337,0.014556,0.05701,
+escalera,2025,Propiedad sin hipoteca,sin_direccion_desde,0.04712,-0.189119,0.203768,
+escalera,2025,Propiedad sin hipoteca,sin_direccion_hasta,1.411736,1.350558,1.481975,
+escalera,2025,Propiedad sin hipoteca,techo,1.024371,0.942902,1.100905,
+escalera,2025,Propiedad sin hipoteca,techo_bajo,0.823424,0.751933,0.895884,
+escalera,2025,Propiedad sin hipoteca,techo_alto,1.045469,0.964107,1.123689,
+escalera,2025,Propiedad con hipoteca,sin_direccion_desde,0.30404,0.126911,0.445501,
+escalera,2025,Propiedad con hipoteca,sin_direccion_hasta,1.391963,1.317878,1.468289,
+escalera,2025,Propiedad con hipoteca,techo,0.970442,0.863537,1.064563,
+escalera,2025,Propiedad con hipoteca,techo_bajo,0.694542,0.613051,0.77754,
+escalera,2025,Propiedad con hipoteca,techo_alto,0.999882,0.888862,1.093899,

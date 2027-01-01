@@ -1,0 +1,17 @@
+version,hogares,medida,bien,valor,error,desde,hasta
+Entre zonas,31018,Inquilinos,energia,-0.190846,0.146139,-0.504283,0.12259
+Entre zonas,31018,Inquilinos,alimentos,0.02666,0.098947,-0.18556,0.238879
+Entre zonas,31018,Inquilinos,transporte,-0.156534,0.185817,-0.555073,0.242004
+Entre zonas,31018,Inquilinos,resto,0.052022,0.030502,-0.013398,0.117441
+Entre zonas,203618,Propietarios,energia,-0.159759,0.166111,-0.516032,0.196514
+Entre zonas,203618,Propietarios,alimentos,0.040101,0.102491,-0.17972,0.259922
+Entre zonas,203618,Propietarios,transporte,-0.141857,0.12441,-0.40869,0.124977
+Entre zonas,203618,Propietarios,resto,0.033416,0.027653,-0.025894,0.092725
+En el tiempo,31018,Inquilinos,energia,-0.124708,0.282989,-0.731659,0.482243
+En el tiempo,31018,Inquilinos,alimentos,0.085339,0.166565,-0.271907,0.442586
+En el tiempo,31018,Inquilinos,transporte,-0.610056,0.314364,-1.284301,0.064188
+En el tiempo,31018,Inquilinos,resto,0.130073,0.0822,-0.046229,0.306375
+En el tiempo,203618,Propietarios,energia,-0.167427,0.133907,-0.454628,0.119774
+En el tiempo,203618,Propietarios,alimentos,0.120507,0.109574,-0.114506,0.355521
+En el tiempo,203618,Propietarios,transporte,-0.356148,0.14302,-0.662895,-0.049401
+En el tiempo,203618,Propietarios,resto,0.046821,0.035806,-0.029976,0.123618

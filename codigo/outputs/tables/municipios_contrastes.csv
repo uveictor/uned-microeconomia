@@ -1,0 +1,8 @@
+version,hogares,sistema,contraste,F,gl1,gl2,p
+Entre zonas,31018,Inquilinos,Precio del alquiler,1.071412,3,12,0.397791
+Entre zonas,203618,Propietarios,Precio del alquiler,0.969644,3,12,0.438937
+En el tiempo,31018,Inquilinos,Homogeneidad,0.859169,4,11,0.517687
+En el tiempo,31018,Inquilinos,Simetría,0.228143,6,9,0.957018
+En el tiempo,31018,Inquilinos,Homogeneidad y simetría,3.797511,10,5,0.076901
+En el tiempo,31018,Inquilinos,Precio del alquiler,1.730863,3,12,0.213785
+En el tiempo,203618,Propietarios,Precio del alquiler,3.163538,3,12,0.064053
