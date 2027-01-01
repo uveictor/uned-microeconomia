@@ -4,7 +4,7 @@ Este repositorio contiene **un trabajo principal y dos complementos**:
 
 | | Qué es | Dónde está |
 |---|---|---|
-| **Trabajo principal** | **El modelo de Rotterdam en España**, comentario crítico de García y Velilla (2018) para la asignatura de Microeconomía del Máster en Investigación en Economía de la UNED, curso 2026-2027 | [PDF](documentos/El_modelo_de_Rotterdam_en_Espana.pdf) |
+| **Trabajo principal** | **El modelo de Rotterdam en España**, comentario crítico de García y Velilla (2018) para la asignatura de Microeconomía del Máster en Investigación en Economía de la UNED, curso 2026-2027 | [PDF](documentos/El_modelo_de_Rotterdam_en_Espana.pdf) y [Word](documentos/El_modelo_de_Rotterdam_en_Espana.docx) |
 | Complemento | **El alquiler que nadie paga**, un trabajo propio, aparte de la asignatura, que amplía lo que el principal dice de la vivienda | [PDF](documentos/El_alquiler_que_nadie_paga.pdf) y [Word](documentos/El_alquiler_que_nadie_paga.docx) |
 | Complemento | **datos_publicos**, una página web y una librería para consultar y descargar datos oficiales | [Página web](https://uveictor.github.io/datos-publicos/) y [código](https://github.com/uveictor/datos-publicos) |
 
@@ -26,7 +26,7 @@ El artículo de García y Velilla da una sola cifra para la vivienda. Este traba
 
 ## 3. Complemento: la web de datos públicos
 
-[datos_publicos](https://uveictor.github.io/datos-publicos/) busca, dibuja y descarga datos del INE, Eurostat, el Banco de España y otras fuentes oficiales desde el navegador, sin instalar nada, y enseña el código de cada consulta. También es una librería de Python. Los programas de este repositorio que descargan datos usan una parte de ella, que ya está incluida en `codigo/datos_publicos`.
+[datos_publicos](https://uveictor.github.io/datos-publicos/) busca, dibuja y descarga datos del INE, Eurostat, el Banco de España y otras fuentes oficiales desde el navegador, y enseña el código de cada consulta. También es una librería de Python. Los programas de este repositorio que descargan datos la usan, y se instala con las demás al ejecutar `pip install -r requirements.txt`.
 
 [![La página de datos_publicos, con el tipo de interés de las hipotecas y el código que lo descarga](imagenes/web_datos_publicos.png)](https://uveictor.github.io/datos-publicos/)
 
@@ -35,8 +35,6 @@ El artículo de García y Velilla da una sola cifra para la vivienda. Este traba
 [calculos.pdf](documentos/calculos.pdf) explica cada cálculo y da su resultado. La primera parte es del trabajo principal y sigue sus mismos apartados. La segunda es de «El alquiler que nadie paga».
 
 ![Los dos trabajos, sus cálculos, los cuadernos que los hacen y los datos de los que salen](imagenes/contenido.png)
-
-**Para revisar los cálculos basta con leer `calculos.pdf`.** Lo que sigue sirve para repetirlos.
 
 ## Cómo se replican los resultados
 
@@ -84,7 +82,7 @@ jupyter lab notebooks
 |---|---|
 | `1_articulo.ipynb` | Cada pregunta del trabajo, el programa que la contesta y su resultado |
 | `2_anexos.ipynb` | Los resultados de los anexos |
-| `3_teoria.ipynb` | El modelo paso a paso, con números que se pueden cambiar. No necesita datos |
+| `3_teoria.ipynb` | El modelo paso a paso, con ejemplos numéricos |
 
 Para volver a calcularlo todo desde el principio, incluida la descarga de los datos:
 
@@ -112,7 +110,6 @@ codigo/
   outputs/               los resultados, en CSV, y las figuras
   paper/                 el texto, la bibliografía y una guía del modelo
   formato/               el aspecto de las tablas, las figuras y los documentos
-  datos_publicos/        la descarga de los datos del INE y del Ministerio de Vivienda
   data/                  aquí se guardan los microdatos al descargarlos
 ```
 
@@ -122,8 +119,8 @@ codigo/
 |---|---|---|
 | García y Velilla (2018), [MPRA 88785](https://mpra.ub.uni-muenchen.de/88785/) | Las tablas 1 a 5 de su artículo | Incluidas, en `comentario/datos` |
 | INE, OCDE, Eurostat y Banco Mundial | Consumo por grupos, renta y población | Incluidas, en `comentario/datos` |
-| INE | Encuesta de Presupuestos Familiares, Encuesta de Condiciones de Vida, IPC, alquileres y turismo | Se descargan al ejecutar |
-| Ministerio de Vivienda | Alquileres por municipio | Se descargan al ejecutar |
+| INE | Encuesta de Presupuestos Familiares, Encuesta de Condiciones de Vida, IPC, alquileres y turismo | Se descargan al ejecutar, con [datos_publicos](https://github.com/uveictor/datos-publicos) |
+| Ministerio de Vivienda | Alquileres por municipio | Se descargan al ejecutar, con [datos_publicos](https://github.com/uveictor/datos-publicos) |
 
 Los microdatos del INE no se incluyen. Si el INE o el Ministerio revisan sus datos, los resultados que se vuelvan a calcular pueden cambiar un poco respecto a los publicados aquí.
 
