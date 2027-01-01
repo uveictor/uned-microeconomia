@@ -1,16 +1,40 @@
 # UNED - Microeconomía
 
-Dos trabajos de la asignatura de Microeconomía del Máster en Investigación en Economía de la UNED, curso 2026-2027, con todo lo necesario para leer sus cálculos y repetirlos.
+Este repositorio contiene **un trabajo principal y dos complementos**:
+
+| | Qué es | Dónde está |
+|---|---|---|
+| **Trabajo principal** | **El modelo de Rotterdam en España**, comentario crítico de García y Velilla (2018) para la asignatura de Microeconomía del Máster en Investigación en Economía de la UNED, curso 2026-2027 | [PDF](documentos/El_modelo_de_Rotterdam_en_Espana.pdf) |
+| Complemento | **El alquiler que nadie paga**, un trabajo propio, aparte de la asignatura, que amplía lo que el principal dice de la vivienda | [PDF](documentos/El_alquiler_que_nadie_paga.pdf) y [Word](documentos/El_alquiler_que_nadie_paga.docx) |
+| Complemento | **datos_publicos**, una página web y una librería para consultar y descargar datos oficiales | [Página web](https://uveictor.github.io/datos-publicos/) y [código](https://github.com/uveictor/datos-publicos) |
+
+## 1. El trabajo principal: El modelo de Rotterdam en España
+
+García y Velilla (2018) estiman cómo cambia la demanda de cinco grupos de bienes en España entre 1980 y 2015. El trabajo explica su artículo, revisa sus cálculos, contrasta los supuestos de la teoría y repite las estimaciones con otros datos y otros modelos. La clasificación de los bienes en necesarios y de lujo se mantiene en general. Tienen menos apoyo la evolución de las elasticidades, los efectos de unos precios sobre otros bienes y la idea de que el modelo representa las preferencias de los hogares.
+
+**[Leer el trabajo](documentos/El_modelo_de_Rotterdam_en_Espana.pdf)**
+
+![Resumen visual del trabajo principal: qué comenta, cómo está organizado, las elasticidades de los cinco grupos, qué se mantiene del artículo y la conclusión](imagenes/resumen_principal.png)
+
+## 2. Complemento: El alquiler que nadie paga
+
+El artículo de García y Velilla da una sola cifra para la vivienda. Este trabajo la separa entre inquilinos y propietarios con los datos de la Encuesta de Presupuestos Familiares, y estudia cuánto influye el alquiler que el INE imputa a quien vive en su propia casa. Se puede leer aparte, y el anexo B del trabajo principal lo resume.
+
+**[Leer el complemento](documentos/El_alquiler_que_nadie_paga.pdf)**
+
+![Resumen visual del complemento: el problema con dos vecinos, cómo está organizado, las elasticidades de inquilinos y propietarios, qué encuentra y qué aporta al trabajo principal](imagenes/resumen_alquiler.png)
+
+## 3. Complemento: la web de datos públicos
+
+[datos_publicos](https://uveictor.github.io/datos-publicos/) busca, dibuja y descarga datos del INE, Eurostat, el Banco de España y otras fuentes oficiales desde el navegador, sin instalar nada, y enseña el código de cada consulta. También es una librería de Python. Los programas de este repositorio que descargan datos usan una parte de ella, que ya está incluida en `codigo/datos_publicos`.
+
+[![La página de datos_publicos, con el tipo de interés de las hipotecas y el código que lo descarga](imagenes/web_datos_publicos.png)](https://uveictor.github.io/datos-publicos/)
+
+## Los cálculos
+
+[calculos.pdf](documentos/calculos.pdf) explica cada cálculo y da su resultado. La primera parte es del trabajo principal y sigue sus mismos apartados. La segunda es de «El alquiler que nadie paga».
 
 ![Los dos trabajos, sus cálculos, los cuadernos que los hacen y los datos de los que salen](imagenes/contenido.png)
-
-## Los documentos
-
-| Documento | De qué trata |
-|---|---|
-| [El modelo de Rotterdam en España](documentos/El_modelo_de_Rotterdam_en_Espana.pdf) | Comentario crítico de García y Velilla (2018), que estiman la demanda de cinco grupos de bienes en España entre 1980 y 2015 |
-| [El alquiler que nadie paga](documentos/El_alquiler_que_nadie_paga.pdf) | Si la vivienda es un bien necesario para inquilinos y propietarios, y cómo influye el alquiler que el INE imputa a quien vive en su propia casa. También en [Word](documentos/El_alquiler_que_nadie_paga.docx) |
-| [Los cálculos de los dos trabajos](documentos/calculos.pdf) | Cada cálculo, explicado y con su resultado. La primera parte es del comentario y sigue sus mismos apartados. La segunda es de «El alquiler que nadie paga» |
 
 **Para revisar los cálculos basta con leer `calculos.pdf`.** Lo que sigue sirve para repetirlos.
 
@@ -38,7 +62,7 @@ pip install -r requirements.txt
 
 `python trabajo.py comprobar` dice si falta algo.
 
-### 2. El modelo de Rotterdam en España
+### 2. El trabajo principal: El modelo de Rotterdam en España
 
 ```
 jupyter lab comentario/replica.ipynb
@@ -48,7 +72,7 @@ En el menú se elige **Run** y **Run All Cells**. El cuaderno calcula las tablas
 
 La última celda compara las cifras anotadas con las calculadas y da un error si alguna no coincide.
 
-### 3. El alquiler que nadie paga
+### 3. El complemento: El alquiler que nadie paga
 
 Los resultados ya están calculados en `outputs/tables` y se ven, en orden, en los cuadernos:
 
@@ -73,8 +97,8 @@ Tarda alrededor de media hora en un ordenador con cuatro núcleos. También se p
 ## Qué hay en cada carpeta
 
 ```
-documentos/              los dos trabajos y calculos.pdf
-imagenes/                la imagen de esta página
+documentos/              el trabajo principal, su complemento y calculos.pdf
+imagenes/                las imágenes de esta página
 codigo/
   requirements.txt       lo que hay que instalar
   ajustes.py             años, réplicas, semilla y supuestos: lo que se puede cambiar
